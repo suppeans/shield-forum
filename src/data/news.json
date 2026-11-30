@@ -7,6 +7,65 @@
     "priority": 3,
     "region": "japan",
     "edition_date": "2026-12-01",
+    "collected_at": "2026-12-01T08:58:12+09:00",
+    "is_sample": false,
+    "id": "nttwest-20261130-business-it-omakase",
+    "title": "NTT西日本、中堅・中小企業向けITサービス4種を統合、相談窓口を一本化",
+    "summary": "NTT西日本は11月30日、セキュリティ、ルーター、Wi-Fi、クラウドストレージの4サービスを「ビジネスITおまかせプラン」として12月1日から提供すると発表した。必要な機能を選んで組み合わせ、共通の窓口で相談できるようにする。",
+    "category": "dx",
+    "source": "NTT西日本株式会社",
+    "source_url": "https://www.ntt-west.co.jp/news/2611/261130a.html",
+    "why_it_matters": "専任のIT担当者を置きにくい国内企業にとって、ネットワークとセキュリティの問い合わせ先がまとまることは運用負担を減らす選択肢になる。導入時は、必要な機能と契約条件を既存環境に照らして確認したい。",
+    "core_facts": [
+      "11月30日の公告で、12月1日からの提供開始を案内した。",
+      "従来のセキュリティ、ルーター、Wi-Fi、クラウドストレージの4サービスを共通の体系にまとめる。",
+      "10Gbps対応ルーター、Wi-Fi 7、クラウド型セキュリティなどから機能を選択・組み合わせて利用する。",
+      "問い合わせや設定変更の支援を一つのサポートセンターで受け付ける。チャット対応やプッシュ通知は今後の検討事項。"
+    ],
+    "tags": [
+      "中小企業",
+      "IT運用",
+      "ネットワーク",
+      "セキュリティ"
+    ]
+  },
+  {
+    "published_at": "2026-11-30T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-01",
+    "collected_at": "2026-12-01T08:58:12+09:00",
+    "is_sample": false,
+    "id": "dena-20261130-nagisa-fam-acquisition",
+    "title": "DeNA、ファンクラブ基盤「FAM」のNagisaを完全子会社化へ",
+    "summary": "DeNAは11月30日、ファンクラブプラットフォーム「FAM」を運営するNagisaの全株式取得に向け、譲渡契約の締結を決議したと発表した。チケット、ファンクラブ、物販の仕組みを一体で提供する事業の拡大を目指す。",
+    "category": "business",
+    "source": "株式会社ディー・エヌ・エー",
+    "source_url": "https://dena.com/jp/news/5485/",
+    "why_it_matters": "日本の興行・ファンビジネスで、複数の運営ツールをまとめる動きとなる。DeNAの開発力とNagisaの運営知見を組み合わせる計画で、今後の機能統合や利用者の体験が焦点になる。",
+    "core_facts": [
+      "11月30日の取締役会で、全株式取得による完全子会社化に向けた株式等の譲渡契約の締結を決議した。",
+      "FAMはファンクラブ運営、コンテンツ配信、グッズEC、チケット販売などを支援する。",
+      "Nagisaの運営知見とDeNAのシステム開発力・AI活用実績を組み合わせ、顧客体験や事業者向け機能の向上を図る方針。",
+      "DeNAグループのスタジアム・アリーナなどの施設利用も含めた事業展開を目指す。"
+    ],
+    "tags": [
+      "企業買収",
+      "ファンプラットフォーム",
+      "エンタメDX"
+    ]
+  },
+  {
+    "published_at": "2026-11-30T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-01",
     "collected_at": "2026-12-01T00:59:40.000+09:00",
     "is_sample": false,
     "id": "scsk-20261130-ai-development-workflow",
