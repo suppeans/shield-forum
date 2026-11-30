@@ -1,5 +1,35 @@
 [
   {
+    "id": "iret-20261130-clumio-cloudrecover",
+    "title": "KDDIアイレット、AWS向けバックアップ「Clumio CloudRecover」の提供を開始",
+    "summary": "KDDIアイレットは11月30日、Commvaultとの提携に基づき、AWSのデータとワークロードの復旧を支援するClumio CloudRecoverをAWS Marketplaceで提供開始した。利用者のAWSアカウント外にバックアップを分離して保管する。",
+    "category": "cloud",
+    "source": "KDDIアイレット株式会社",
+    "source_url": "https://cloudpack.jp/info/20261130.html",
+    "published_at": "2026-11-30T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "バックアップまで狙う攻撃に備え、日本のAWS利用企業が本番環境と復旧用データを分離する選択肢が増える。導入時は、必要な復旧時間や保管場所、権限管理を自社の要件に合わせて確認することが重要となる。",
+    "core_facts": [
+      "Commvaultとのパートナー契約は11月2日付。サービス提供は11月30日に開始した。",
+      "バックアップを利用者のAWSアカウント外に分離し、変更・削除を制限する仕組みで保管する。",
+      "エージェント不要のSaaS型サービスで、日本国内でのデータ保管にも対応する。",
+      "cloudpackと組み合わせたプランは今後検討する段階にある。"
+    ],
+    "tags": [
+      "AWS",
+      "バックアップ",
+      "サイバーレジリエンス",
+      "データ復旧"
+    ],
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-11-30",
+    "collected_at": "2026-11-30T17:02:32+09:00",
+    "is_sample": false
+  },
+  {
     "id": "gmo-20261127-cyber-aegis",
     "title": "GMO、個人・中小企業向け対策を掲げる「サイバー・イージス構想」を発表",
     "summary": "GMOインターネットグループは11月27日、サイバー攻撃の被害予防を目指す民間構想を発表した。特許出願中の技術を核に、個人・中小企業向け対策ソフトの無償配布やアイデアコンテストを今後展開する計画。",
