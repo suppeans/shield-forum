@@ -1,5 +1,64 @@
 [
   {
+    "published_at": "2026-11-30T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-01",
+    "collected_at": "2026-12-01T00:59:40.000+09:00",
+    "is_sample": false,
+    "id": "scsk-20261130-ai-development-workflow",
+    "title": "SCSK、開発全工程を支援するAIワークフローを導入、4,000人に実践教育へ",
+    "summary": "SCSKは11月30日、要件定義からテストまでをAIエージェントでつなぐ開発・保守の仕組みを、10月から導入していると発表した。2026年度末までにエンジニア4,000人を対象に実践教育を行う方針。",
+    "category": "development",
+    "source": "SCSK株式会社",
+    "source_url": "https://www.scsk.jp/news/2026/pdf/20261130.pdf",
+    "why_it_matters": "国内の大規模システム開発で、AI活用をコード生成から工程間の連携や品質確認へ広げる動きとなる。効果を見極めるには、手戻りや確認負担がどの程度変わるかを現場で検証する必要がある。",
+    "core_facts": [
+      "発表日は11月30日で、導入開始は2026年10月。要件定義、設計、実装、テストを支援する。",
+      "自社の開発標準「SmartEpisode Plus」の知見をAIエージェントに組み込む。",
+      "工程ごとの品質確認と、上流工程の成果物を独立して検証する仕組みを設ける。",
+      "2026年度末までに4,000人への実践教育を予定し、開発基盤「NebulaCore DevCond」への搭載も順次進める。"
+    ],
+    "tags": [
+      "AI駆動開発",
+      "品質管理",
+      "エンジニア育成"
+    ]
+  },
+  {
+    "published_at": "2026-11-30T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-01",
+    "collected_at": "2026-12-01T00:59:40.000+09:00",
+    "is_sample": false,
+    "id": "ipa-20261130-systems-engineering-report",
+    "title": "IPA、AI活用や人材育成を含むシステムズエンジニアリングの動向報告を公開",
+    "summary": "IPAは11月30日、2026年の国際会議での議論を基に、システムズエンジニアリングの動向を整理した報告書を公開した。技術基盤、AIの活用、組織・人材の3分野から8つの論点を紹介する。",
+    "category": "development",
+    "source": "独立行政法人情報処理推進機構（IPA）",
+    "source_url": "https://www.ipa.go.jp/digital/software-survey/systems_engineering_report2026.html",
+    "why_it_matters": "複数のシステムや組織が連携するサービスを設計する日本の実務者にとって、技術と組織の両面から開発方法を見直す材料になる。AIを導入する際の要求整理や人による監督も検討対象となる。",
+    "core_facts": [
+      "公開日は2026年11月30日。2026年開催の国際カンファレンスの発表や議論を整理した。",
+      "MBSE、ミッションエンジニアリング、AIを用いた要求工学、検証と妥当性確認など8つの論点を扱う。",
+      "人による監督、組織変革、人材育成、Agilityも取り上げる。",
+      "企業・行政・研究機関などで複雑なシステムの企画、設計、開発、管理に関わる実務者や管理者を対象とする。"
+    ],
+    "tags": [
+      "システム設計",
+      "要求工学",
+      "AI活用",
+      "人材育成"
+    ]
+  },
+  {
     "id": "iret-20261130-clumio-cloudrecover",
     "title": "KDDIアイレット、AWS向けバックアップ「Clumio CloudRecover」の提供を開始",
     "summary": "KDDIアイレットは11月30日、Commvaultとの提携に基づき、AWSのデータとワークロードの復旧を支援するClumio CloudRecoverをAWS Marketplaceで提供開始した。利用者のAWSアカウント外にバックアップを分離して保管する。",
