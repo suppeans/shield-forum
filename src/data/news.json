@@ -1,5 +1,65 @@
 [
   {
+    "published_at": "2026-12-01T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 1,
+    "region": "japan",
+    "edition_date": "2026-12-01",
+    "collected_at": "2026-12-01T17:00:42+09:00",
+    "is_sample": false,
+    "id": "jpcert-20261201-movabletype-command-injection",
+    "title": "JPCERT/CC、Movable Typeの悪用確認済み脆弱性で早期対策を呼びかけ",
+    "summary": "JPCERT/CCは12月1日、Movable TypeのOSコマンドインジェクション脆弱性「CVE-2026-125615」について注意喚起した。開発元は悪用する攻撃を観測しており、対象環境では修正版への更新と侵害調査情報の確認が必要となる。",
+    "category": "security",
+    "source": "JPCERT/CC",
+    "source_url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+    "why_it_matters": "国内の企業・組織が運用するWebサイトで、サーバー上のコマンド実行につながり得る問題となる。更新だけでなく、すでに侵害されていないかを確認する作業も重要になる。",
+    "core_facts": [
+      "12月1日公開の注意喚起で、遠隔の第三者が任意のOSコマンドを実行する可能性を説明している。",
+      "開発元によると悪用する攻撃が観測されており、サポート終了版を含むMovable Type 3.3以降が影響を受ける。",
+      "修正版への更新を推奨。クラウド版は12月1日のメンテナンスで修正済みとされる。",
+      "早期更新が難しい場合の回避策と、開発元による侵害調査方法も案内している。"
+    ],
+    "tags": [
+      "Movable Type",
+      "脆弱性",
+      "Webサイト運用",
+      "インシデント対応"
+    ]
+  },
+  {
+    "published_at": "2026-12-01T11:30:00+09:00",
+    "published_time_known": true,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "global",
+    "edition_date": "2026-12-01",
+    "collected_at": "2026-12-01T17:00:42+09:00",
+    "is_sample": false,
+    "id": "cloudera-20261201-maui",
+    "title": "Cloudera、企業データを自然言語で扱うAI代理インターフェース「Maui」を発表",
+    "summary": "Clouderaは12月1日、複数の専門AIエージェントを連携させる「Maui」を国内向けに発表した。クラウド、オンプレミス、隔離環境に対応し、データへの変更は利用者の承認後に実行する。Anywhere Cloudとともに一般提供済みとしている。",
+    "category": "ai",
+    "source": "Cloudera株式会社",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000074.000124537.html",
+    "why_it_matters": "機密データを自社環境で管理する日本企業にとって、配置場所や権限管理を維持しながらAIを使う選択肢となる。実務への導入では、承認範囲やアクセス権限、処理結果の確認方法を具体化する必要がある。",
+    "core_facts": [
+      "国内向け発表は12月1日。MauiとCloudera Anywhere Cloudは一般提供を開始している。",
+      "パブリッククラウド、オンプレミス、外部ネットワークから隔離した環境での利用に対応する。",
+      "実行計画を提示し、利用者が承認するまで変更を実行しない仕組みを備える。",
+      "共通のデータカタログやガバナンスモデルを利用し、利用者に権限があるデータだけを参照する設計。"
+    ],
+    "tags": [
+      "AIエージェント",
+      "データ基盤",
+      "ハイブリッドクラウド",
+      "ガバナンス"
+    ]
+  },
+  {
     "published_at": "2026-11-30T00:00:00+09:00",
     "published_time_known": false,
     "image_url": null,
