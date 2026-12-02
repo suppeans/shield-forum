@@ -1,5 +1,35 @@
 [
   {
+    "id": "nttpc-20261202-prime-connectone-10g",
+    "title": "NTTPC、Prime ConnectONEに最大概ね10Gbps対応の2プランを追加",
+    "summary": "NTTPCは12月2日、企業向けネットワーク・セキュリティサービスの新プラン2種を発表した。仮想UTM経由のインターネット接続と、フレッツ 光クロスを利用する閉域網接続を用意する。両プランの提供開始日は11月5日。",
+    "category": "cloud",
+    "source": "NTTPCコミュニケーションズ株式会社",
+    "source_url": "https://www.nttpc.co.jp/press/2026/12/202612021100.html",
+    "published_at": "2026-12-02T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "国内企業がAIやクラウドの利用拡大に合わせて拠点ネットワークを見直す際、高速化と防御機能を組み合わせる選択肢となる。最大速度の表記だけでなく、共用・ベストエフォートの条件や対象通信を確認したい。",
+    "core_facts": [
+      "12月2日の公告で新プランを紹介。提供開始日は2026年11月5日と明記する。",
+      "インターネットコネクト Standardは共用型10Gbpsに対応し、仮想UTM経由の接続とDDoS攻撃対策などを提供する。",
+      "ベストエフォート Premium クローズドタイプはフレッツ 光クロスを使い、インターネットを経由しない拠点間通信に対応する。",
+      "ブレイクアウトの対象は提供開始時点でWindows、Adobe、macOSの更新通信。広域フェイルオーバーは2027年1月の提供予定。"
+    ],
+    "tags": [
+      "企業ネットワーク",
+      "閉域網",
+      "セキュリティ",
+      "クラウド接続"
+    ],
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-03",
+    "collected_at": "2026-12-03T01:02:57+09:00",
+    "is_sample": false
+  },
+  {
     "id": "aws-20261202-mufg-ai-collaboration",
     "title": "MUFGとAWS、生成AIとグローバルクラウド基盤で連携を拡大",
     "summary": "AWSはMUFGとの連携強化を発表し、12月2日に日本語リリースを公開した。MUFGはAWSを主要AIプロバイダーの一つとし、Amazon Bedrockの業務・開発利用や、グローバルなクラウド環境の整備を進める。",
