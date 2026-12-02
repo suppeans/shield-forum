@@ -1,5 +1,35 @@
 [
   {
+    "id": "aws-20261202-mufg-ai-collaboration",
+    "title": "MUFGとAWS、生成AIとグローバルクラウド基盤で連携を拡大",
+    "summary": "AWSはMUFGとの連携強化を発表し、12月2日に日本語リリースを公開した。MUFGはAWSを主要AIプロバイダーの一つとし、Amazon Bedrockの業務・開発利用や、グローバルなクラウド環境の整備を進める。",
+    "category": "dx",
+    "source": "AWS（アマゾンジャパン合同会社）",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000002227.000004612.html",
+    "published_at": "2026-12-02T08:00:00+09:00",
+    "published_time_known": true,
+    "image_url": null,
+    "why_it_matters": "国内の大手金融グループで、生成AI導入とクラウド統制を一体で進める事例となる。金融システムの開発や顧客対応にAIを広げる際、権限管理と復旧体制を併せて整える重要性を示している。",
+    "core_facts": [
+      "日本語リリースは12月2日8時公開で、本文の発表日表記は12月1日。",
+      "三菱UFJ銀行はAmazon Bedrock経由でClaude Codeを利用する環境を整備し、開発での活用を進めている。",
+      "約2,500席規模のコンタクトセンターでAmazon Connect Customerを採用し、法人向けから段階的に展開する計画。",
+      "三菱UFJニコスはメインフレームのクラウド移行に向けたPoCを進め、銀行では多世代バックアップなど復旧基盤の構築にも取り組む。"
+    ],
+    "tags": [
+      "金融DX",
+      "生成AI",
+      "AWS",
+      "クラウド基盤"
+    ],
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-02",
+    "collected_at": "2026-12-02T17:00:15+09:00",
+    "is_sample": false
+  },
+  {
     "id": "lac-20261201-jsoc-defense360",
     "title": "ラック、検知から隔離・遮断まで支援する「JSOC Defense360°」を発表",
     "summary": "ラックは12月1日、複数のセキュリティ製品の情報とAIを活用し、脅威の検知から判断・対処までを支援する新サービスを発表した。2027年4月に提供を開始し、その後も機能を段階的に拡充する計画。",
