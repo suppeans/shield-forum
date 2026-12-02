@@ -1,5 +1,35 @@
 [
   {
+    "id": "nodejs-20261202-december-security-preannouncement",
+    "title": "Node.js、22・24・26系のセキュリティ更新を12月9日以降に予定",
+    "summary": "Node.jsプロジェクトは12月2日、22.x、24.x、26.xの脆弱性を修正する更新を12月9日またはその直後に公開すると予告した。各系列の修正対象で最も高い深刻度はHIGH。現時点では修正版の公開前となる。",
+    "category": "security",
+    "source": "Node.jsプロジェクト",
+    "source_url": "https://nodejs.org/ja/blog/vulnerability/december-2026-security-releases",
+    "published_at": "2026-12-02T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "Node.jsを使う国内のWebサービスや業務システムでは、稼働中のバージョンを確認し、公開後の更新と動作確認を準備する判断材料になる。サポート終了版を利用している場合は、保守対象の系列への移行も検討したい。",
+    "core_facts": [
+      "公式ブログの12月2日付の告知で、22.x、24.x、26.xを更新対象としている。",
+      "3系列とも、修正対象の最高深刻度はHIGHと説明している。",
+      "修正版は12月9日またはその直後に公開予定で、今回の告知は提供開始の発表ではない。",
+      "プロジェクトはサポート終了版も影響を受けると注意し、保守対象の最新バージョンの利用を呼びかけている。"
+    ],
+    "tags": [
+      "Node.js",
+      "脆弱性",
+      "セキュリティ更新",
+      "Web開発"
+    ],
+    "featured": true,
+    "priority": 2,
+    "region": "global",
+    "edition_date": "2026-12-03",
+    "collected_at": "2026-12-03T08:56:20+09:00",
+    "is_sample": false
+  },
+  {
     "id": "nttpc-20261202-prime-connectone-10g",
     "title": "NTTPC、Prime ConnectONEに最大概ね10Gbps対応の2プランを追加",
     "summary": "NTTPCは12月2日、企業向けネットワーク・セキュリティサービスの新プラン2種を発表した。仮想UTM経由のインターネット接続と、フレッツ 光クロスを利用する閉域網接続を用意する。両プランの提供開始日は11月5日。",
