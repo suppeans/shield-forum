@@ -1,5 +1,34 @@
 [
   {
+    "id": "gartner-20261203-cloud-ai-trends",
+    "title": "Gartner、日本企業向けに2027年のクラウド・AI基盤の10トレンドを発表",
+    "summary": "ガートナージャパンは12月3日、日本企業が2027年に向けて注視すべき10のトレンドを発表した。AI向け計算基盤の使い分けに加え、AIエージェントの統制や、自社で基盤を選択・変更できる能力の確保を重視している。",
+    "category": "cloud",
+    "source": "ガートナージャパン株式会社",
+    "source_url": "https://www.gartner.co.jp/ja/newsroom/press-releases/2026-12-03-gartner-identifies-cloud-and-ai-computing-trends-to-watch-through-2027",
+    "published_at": "2026-12-03T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "国内企業がAI基盤を選ぶ際、性能や料金とともに統制と運用能力を検討する材料となる。将来の市場動向に関するGartnerの見解であり、確定した普及状況とは分けて読む必要がある。",
+    "core_facts": [
+      "12月3日付の発表で、クラウド・AI基盤、エージェントの統制、組織などに関する10のトレンドを示した。",
+      "Gartnerは、大手クラウド、GPU中心のネオクラウド、自社用途のAI計算基盤を組み合わせて使う重要性を指摘する。",
+      "AIエージェントの統制では、安全性、セキュリティ、費用管理、組織・人材など8つの観点を挙げている。"
+    ],
+    "tags": [
+      "AI基盤",
+      "クラウド戦略",
+      "AIエージェント",
+      "ガバナンス"
+    ],
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-03",
+    "collected_at": "2026-12-03T16:57:45+09:00",
+    "is_sample": false
+  },
+  {
     "id": "nodejs-20261202-december-security-preannouncement",
     "title": "Node.js、22・24・26系のセキュリティ更新を12月9日以降に予定",
     "summary": "Node.jsプロジェクトは12月2日、22.x、24.x、26.xの脆弱性を修正する更新を12月9日またはその直後に公開すると予告した。各系列の修正対象で最も高い深刻度はHIGH。現時点では修正版の公開前となる。",
