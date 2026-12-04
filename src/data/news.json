@@ -1,5 +1,62 @@
 [
   {
+    "published_at": "2026-12-04T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-04",
+    "collected_at": "2026-12-04T17:01:52+09:00",
+    "is_sample": false,
+    "id": "nec-20261204-claude-modernization",
+    "title": "NEC、Claude Codeを活用するシステム刷新サービスを12月から提供",
+    "summary": "NECは12月4日、Claude Code向けのCode Modernization Pluginと自社のSIノウハウを組み合わせたサービスを、12月から提供すると発表した。既存システムの分析やコード変換をAIで支援し、人による確認や証跡管理を開発工程に組み込む。",
+    "category": "development",
+    "source": "日本電気株式会社",
+    "source_url": "https://jpn.nec.com/press/202612/20261204_01.html",
+    "why_it_matters": "国内企業の基幹システム刷新で、AIによる作業支援と品質管理を併せて設計する選択肢となる。導入時には、対象システムに応じた検証範囲や、人が判断する工程を確認したい。",
+    "core_facts": [
+      "12月からBluStellar Modernizationの新たなSI手法として提供する。",
+      "既存資産の分析、コード生成・変換、脆弱性チェックなどをClaudeで支援する。",
+      "顧客やNECのルールを参照してAIの作業を制御し、生成内容と根拠をログに残す仕組みを組み込む。"
+    ],
+    "tags": [
+      "AI駆動開発",
+      "モダナイゼーション",
+      "Claude Code"
+    ]
+  },
+  {
+    "published_at": "2026-12-04T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-04",
+    "collected_at": "2026-12-04T17:01:52+09:00",
+    "is_sample": false,
+    "id": "fujitsu-20261204-kozuchi-photon",
+    "title": "富士通、LLM効率化の「Kozuchi PHOTON」を発表、顧客実証を開始",
+    "summary": "富士通は12月4日、LLMの計算量とメモリ使用量を抑えるAIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表した。約100万トークンの長文を扱う自社測定では変換前に比べ約10倍の推論スループットを報告し、同日から顧客との実証を始める。",
+    "category": "ai",
+    "source": "富士通株式会社",
+    "source_url": "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02",
+    "why_it_matters": "国内企業が自社管理のLLMを運用する際の計算資源削減につながる可能性がある。効果はモデルや処理条件に依存するため、業務での精度と応答性能は顧客実証での確認が必要となる。",
+    "core_facts": [
+      "モデル変換技術とPHOTONを発表し、12月4日から業務適用の顧客実証を開始する。",
+      "約100万トークンを扱う測定で、Laguna S 2.1は11.4倍、Inkling 2 Smallは9.3倍の推論スループットを報告する。",
+      "比較はNVIDIA B300を4基使用し、入出力比15対1、KVキャッシュヒット率90％を仮定した多重実行時の富士通測定値。"
+    ],
+    "tags": [
+      "LLM",
+      "推論効率化",
+      "ソブリンAI",
+      "実証実験"
+    ]
+  },
+  {
     "id": "hitachi-20261203-ot-attack-risk-visualization",
     "title": "日立、重要インフラの攻撃経路と規格上のリスクを可視化する技術を開発",
     "summary": "日立は12月3日、複数の監視記録を統合し、攻撃の流れとIEC 62443の要求事項に関わるリスクを整理する技術を発表した。工場を模した環境で評価しており、今後は重要インフラの現場でPoCを進める。",
