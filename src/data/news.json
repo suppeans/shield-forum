@@ -3,6 +3,63 @@
     "image_url": null,
     "region": "japan",
     "edition_date": "2026-12-04",
+    "collected_at": "2026-12-04T09:03:01+09:00",
+    "is_sample": false,
+    "featured": true,
+    "priority": 3,
+    "id": "lineworks-20261203-roger-text-translation",
+    "title": "LINE WORKSラジャー、業務音声を11言語のテキストに翻訳する機能を追加",
+    "summary": "LINE WORKSは12月3日、ラジャーの新版を提供開始した。日本語・英語・韓国語の発話を文字起こしし、選択した言語に翻訳して表示する。翻訳はアドバンストプランで利用できる。",
+    "category": "dx",
+    "source": "LINE WORKS株式会社",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000566.000020202.html",
+    "published_at": "2026-12-03T11:00:00+09:00",
+    "published_time_known": true,
+    "why_it_matters": "国内の小売・介護など、多言語のスタッフが連携する現場で指示を文字でも確認できる選択肢となる。導入時は、入力音声の対応言語と翻訳先の言語、利用プランを分けて確認したい。",
+    "core_facts": [
+      "12月3日にアップデートの提供を開始。翻訳結果はテキストで表示する。",
+      "発話言語は日本語・英語・韓国語。翻訳先は英語、中国語、ベトナム語など11言語に対応する。",
+      "翻訳機能はアドバンストプランで提供。チャンネル単位の設定や、選択したメッセージの翻訳に対応する。"
+    ],
+    "tags": [
+      "現場DX",
+      "多言語対応",
+      "音声AI"
+    ]
+  },
+  {
+    "image_url": null,
+    "region": "japan",
+    "edition_date": "2026-12-04",
+    "collected_at": "2026-12-04T09:03:01+09:00",
+    "is_sample": false,
+    "featured": true,
+    "priority": 3,
+    "id": "digitalagency-20261203-ai-digital-principles-draft",
+    "title": "デジタル庁、AI・デジタル改革原則の修正案を第2回専門調査会で提示",
+    "summary": "デジタル庁は12月3日の第2回専門調査会の資料を公開した。AIを前提に制度や業務を見直す原則や、人が判断・管理の責任を担い、必要に応じてAIを停止できる設計などを修正案に盛り込む。確定した制度ではない。",
+    "category": "policy",
+    "source": "デジタル庁",
+    "source_url": "https://www.digital.go.jp/councils/ai-digital-expert/593ce00b-e109-4394-b879-79f42bc8e8c3",
+    "published_at": "2026-12-03T00:00:00+09:00",
+    "published_time_known": false,
+    "why_it_matters": "日本のAI導入や行政DXで、制度設計とシステム設計をどう結び付けるかを示す検討材料となる。企業には、監視・記録・停止の仕組みを含む今後の議論を追う手掛かりになる。",
+    "core_facts": [
+      "第2回会合は12月3日16時から17時30分に開催。事務局説明資料に改革原則の修正案を掲載する。",
+      "修正案は、AI活用を前提とした規制・制度や業務の再設計を掲げる。",
+      "人による目的設定・監視と必要時の停止、AIを使う業務の事後検証を可能にする措置を示す。",
+      "会議ページの議事概要は後日掲載予定で、資料は検討段階の案として読む必要がある。"
+    ],
+    "tags": [
+      "AI政策",
+      "行政DX",
+      "AIガバナンス"
+    ]
+  },
+  {
+    "image_url": null,
+    "region": "japan",
+    "edition_date": "2026-12-04",
     "collected_at": "2026-12-04T01:05:58+09:00",
     "is_sample": false,
     "featured": true,
