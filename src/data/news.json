@@ -1,5 +1,35 @@
 [
   {
+    "id": "hellocloud-20261204-zdr-router-qwen4",
+    "title": "HelloCloud、ZDR routerでQwen4 35B A3Bの提供を開始",
+    "summary": "HelloCloudは12月4日、LLM推論API「ZDR router」にQwen4 35B A3Bを追加した。料金は100万トークン当たり入力30円、出力95円（税込）。同社は、プロンプトと生成結果の本文を保存せず、日本語で契約・請求・サポートに対応するとしている。",
+    "category": "cloud",
+    "source": "株式会社HelloCloud",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000033.000098195.html",
+    "published_at": "2026-12-04T19:28:00+09:00",
+    "published_time_known": true,
+    "image_url": null,
+    "why_it_matters": "国内企業が新しいモデルを円建てで試す選択肢が増える。業務データを扱う際は、本文を保存しない方針に加え、利用規約や処理環境を確認する必要がある。",
+    "core_facts": [
+      "モデルIDはqwen4-35b-a3bで、12月4日から利用できる。",
+      "料金は100万トークン当たり入力30円、出力95円（税込）の前払い方式。",
+      "同社によると、本文は保存せず、利用ログはトークン数と料金に関する情報に限る。",
+      "OpenAI SDKと互換性があり、思考に使うトークンも出力として課金される。"
+    ],
+    "tags": [
+      "LLM推論API",
+      "生成AI",
+      "データ保持",
+      "円建て課金"
+    ],
+    "featured": false,
+    "priority": 2,
+    "region": "japan",
+    "edition_date": "2026-12-05",
+    "collected_at": "2026-12-05T01:04:44+09:00",
+    "is_sample": false
+  },
+  {
     "published_at": "2026-12-04T00:00:00+09:00",
     "published_time_known": false,
     "image_url": null,
