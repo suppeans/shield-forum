@@ -1,5 +1,65 @@
 [
   {
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-05",
+    "collected_at": "2026-12-05T09:03:57+09:00",
+    "is_sample": false,
+    "id": "iij-20261203-ai-maturity-assessment",
+    "title": "IIJ、社員のAIリテラシーと組織の活用成熟度を診断する機能を追加",
+    "summary": "IIJは12月3日、「DX・AI活用アセスメント with IIJ」に生成AIの診断機能を追加した。個人の知識や活用力に加え、組織の取り組みを8つの推進フェーズで分析し、優先施策をレポートで示す。",
+    "category": "dx",
+    "source": "株式会社インターネットイニシアティブ",
+    "source_url": "https://www.iij.ad.jp/news/pressrelease/2026/1203.html",
+    "published_at": "2026-12-03T00:00:00+09:00",
+    "why_it_matters": "国内企業がAI研修や投資の優先順位を考える際の判断材料となる。診断結果を実際の業務改善につなげるには、自社の課題や成果指標と照らし合わせる必要がある。",
+    "core_facts": [
+      "12月3日から新機能を提供開始した。",
+      "戦略、業務、基盤、ガバナンス、人材、効果測定など8つの領域で組織の状態を分析する。",
+      "Webテストとアンケートは約30分。診断レポートに加えCSV・BIデータを提供する。",
+      "提供形態と料金体系は従来から変更しない。"
+    ],
+    "tags": [
+      "AI人材育成",
+      "組織診断",
+      "生成AI",
+      "DX"
+    ]
+  },
+  {
+    "published_time_known": true,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-05",
+    "collected_at": "2026-12-05T09:03:57+09:00",
+    "is_sample": false,
+    "id": "thirdwave-20261204-netaccess-mou",
+    "title": "サードウェーブ、インドNetAccessとAI開発・人材育成の協業検討へ",
+    "summary": "サードウェーブは12月4日、NetAccess Indiaとの基本合意書締結を発表した。インドでの共同デジタル・AI能力開発センターや、日印のエンジニア交流などを検討する。拠点設立や投資を確約する合意ではない。",
+    "category": "business",
+    "source": "株式会社サードウェーブ",
+    "source_url": "https://www.value-press.com/pressrelease/385308",
+    "published_at": "2026-12-04T15:00:00+09:00",
+    "why_it_matters": "日本企業がインドの開発力や人材と共同でAI事業を育てる構想となる。具体的な拠点や研修の開始時期、投資規模は今後の協議と正式契約を待つ段階にある。",
+    "core_facts": [
+      "AI、IT、事業開発、人材育成で協業機会を検討する枠組みを設ける。",
+      "インドでの共同センター設立を目指し、研究開発やPoC、事業化を検討する。",
+      "エンジニア交流、インターンシップ、研修の機会を検討する。",
+      "法人設立、投資実行、個別施策について法的拘束力のある確約はしていない。"
+    ],
+    "tags": [
+      "日印協業",
+      "AI人材",
+      "研究開発",
+      "基本合意"
+    ]
+  },
+  {
     "id": "hellocloud-20261204-zdr-router-qwen4",
     "title": "HelloCloud、ZDR routerでQwen4 35B A3Bの提供を開始",
     "summary": "HelloCloudは12月4日、LLM推論API「ZDR router」にQwen4 35B A3Bを追加した。料金は100万トークン当たり入力30円、出力95円（税込）。同社は、プロンプトと生成結果の本文を保存せず、日本語で契約・請求・サポートに対応するとしている。",
