@@ -1,5 +1,63 @@
 [
   {
+    "published_at": "2026-12-04T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-05",
+    "collected_at": "2026-12-05T17:02:42+09:00",
+    "is_sample": false,
+    "id": "sakura-20261204-digital-agency-service-site",
+    "title": "デジタル庁のサービス紹介サイト、さくらのクラウドで稼働開始",
+    "summary": "さくらインターネットは12月4日、デジタル庁のサービス紹介サイトに「さくらのクラウド」が採用されたと発表した。サイトは12月3日から同基盤で稼働しており、ガバメントクラウド採択後の具体的な利用事例となる。",
+    "category": "cloud",
+    "source": "さくらインターネット株式会社",
+    "source_url": "https://www.sakura.ad.jp/corporate/information/newsreleases/2026/12/04/1968226460/",
+    "why_it_matters": "行政向けシステムで国産クラウドを利用する具体例が増えた。国内の開発・運用事業者にとって、公共分野の基盤選定や運用体制を検討する際の参考となる。",
+    "core_facts": [
+      "発表日は12月4日、サイトの稼働開始日は12月3日。",
+      "対象は、デジタル庁のウェブサービスやアプリを紹介し、利用者を案内するサイト。",
+      "さくらのクラウドは2026年3月に令和8年度ガバメントクラウドの対象サービスに採択された。"
+    ],
+    "tags": [
+      "ガバメントクラウド",
+      "国産クラウド",
+      "デジタル庁"
+    ]
+  },
+  {
+    "published_at": "2026-12-04T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-05",
+    "collected_at": "2026-12-05T17:02:42+09:00",
+    "is_sample": false,
+    "id": "nagoya-20261204-vertical-gan-ev",
+    "title": "名大とパナソニックHD、縦型GaNインバータでEVの走行を実証",
+    "summary": "名古屋大学とパナソニック ホールディングスの共同研究グループは12月4日、縦型GaNパワーデバイスを使った50kVAのインバータを開発し、電気自動車での走行実証に成功したと発表した。量産開始の発表ではない。",
+    "category": "semiconductors",
+    "source": "名古屋大学",
+    "source_url": "https://www.nagoya-u.ac.jp/researchinfo/result/2026/12/20261204-imass.html",
+    "why_it_matters": "国内の次世代パワー半導体開発が、素子から車両での検証へ進む成果となる。実用化に向けては、車載用途の品質や製造面を含む検証の進展が注目される。",
+    "core_facts": [
+      "縦型GaNデバイスを用いた出力50kVAのトラクションインバータを開発した。",
+      "低インダクタンス化と並列回路設計により、低オン抵抗と200A動作を両立するモジュールを開発した。",
+      "インバータを車両に搭載し、EVの走行を実証した。",
+      "成果は12月9日からのSEMICON Japan 2026で展示紹介する予定。"
+    ],
+    "tags": [
+      "パワー半導体",
+      "GaN",
+      "電気自動車",
+      "産学連携"
+    ]
+  },
+  {
     "published_time_known": false,
     "image_url": null,
     "featured": true,
