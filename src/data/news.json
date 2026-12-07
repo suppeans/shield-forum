@@ -1,5 +1,93 @@
 [
   {
+    "id": "nedo-20261207-joint2-packaging",
+    "title": "NEDOとレゾナック、先端半導体パッケージの一体評価基盤を構築",
+    "summary": "NEDOは12月7日、国内14社が参加するJOINT2で、微細接合・配線と大型基板の技術を組み合わせて評価する基盤を構築したと発表した。材料や装置を横断して検証する研究開発成果で、量産開始の発表ではない。",
+    "category": "semiconductors",
+    "source": "NEDO",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000333.000135644.html",
+    "published_at": "2026-12-07T10:20:00+09:00",
+    "why_it_matters": "国内の材料・装置・基板企業が、個別技術を組み合わせて提案するための基盤となる。AI向け半導体の高密度化に向け、工程間の調整や手戻りを減らせるかが注目される。",
+    "core_facts": [
+      "JOINT2は国内14社が参加し、レゾナックが事業を推進した。",
+      "10μmピッチの接合、配線幅・間隔各1μmの配線、140mm角基板を開発・評価した。",
+      "新川崎に材料・装置・組立・評価を一貫して検証する環境を整備した。",
+      "試作サンプルは12月9日からのSEMICON Japanで初公開する予定。"
+    ],
+    "tags": [
+      "先端半導体",
+      "パッケージング",
+      "共同研究"
+    ],
+    "published_time_known": true,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-08",
+    "collected_at": "2026-12-08T00:57:40+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "fourglobe-20261207-private-globe",
+    "title": "フォーグローブとアクリート、企業専用LLMの構築・運用を月額制で提供",
+    "summary": "両社は12月7日、国内GPUクラウドに企業別の専用環境を構築する「Private Globe」を12月から提供すると発表した。月額8万円（税別）からで、初期費用は個別提示。社内資料の参照や導入後の改善を支援する。",
+    "category": "cloud",
+    "source": "フォーグローブ株式会社",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000062.000060555.html",
+    "published_at": "2026-12-07T16:00:00+09:00",
+    "why_it_matters": "国内企業が専用のAI環境を導入する選択肢が増える。データの保存先、外部接続、同時利用や処理量の上限を確認し、自社の運用条件に合わせて検討する必要がある。",
+    "core_facts": [
+      "国内GPUクラウド上に企業ごとに分離した環境を構築する。",
+      "月額8万円（税別）から。初期費用は個別に提示し、処理量などには構成に応じた上限がある。",
+      "社内資料を参照する回答生成、業務アプリ連携、月次改善を支援する。",
+      "機密情報を外部AIへ送らない構成が基本。外部AIを併用する場合は送信情報や接続先などを事前に合意する。"
+    ],
+    "tags": [
+      "プライベートLLM",
+      "国内クラウド",
+      "企業AI"
+    ],
+    "published_time_known": true,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-08",
+    "collected_at": "2026-12-08T00:57:40+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "macnica-20261207-kawasaki-mendix",
+    "title": "マクニカ、川崎重工のMendixによる内製開発を支援",
+    "summary": "マクニカは12月7日、川崎重工業のローコード開発基盤Mendixを使う内製開発を支援したと発表した。環境構築に加え、開発ルールの整備やOJTを実施。発表によると、初年度の比較検証で従来の開発に対し約5倍の生産性を確認した。",
+    "category": "development",
+    "source": "株式会社マクニカ",
+    "source_url": "https://www.atpress.ne.jp/news/4539013",
+    "published_at": "2026-12-07T13:00:00+09:00",
+    "why_it_matters": "国内製造業で、ローコードの導入と開発者育成を組み合わせる事例となる。公表された生産性は特定の比較検証の結果であり、各社では対象業務や品質要件に応じた評価が必要になる。",
+    "core_facts": [
+      "川崎重工業は2023年からMendixの検証を開始した。",
+      "マクニカはプライベートクラウドへの環境構築、運用手順、開発ルールの整備を支援した。",
+      "OJTやサンプルモジュールの提供、QAサービスで開発者を支援した。",
+      "初年度に過去のJava開発システムと比較し、約5倍の開発生産性を確認したと説明している。"
+    ],
+    "tags": [
+      "ローコード",
+      "内製開発",
+      "製造業DX",
+      "人材育成"
+    ],
+    "published_time_known": true,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-08",
+    "collected_at": "2026-12-08T00:57:40+09:00",
+    "is_sample": false
+  },
+  {
     "id": "japanai-20261207-conoc-estimate-materials",
     "title": "JAPAN AIとCONOC、建設業の見積・仕入れ単価を支援するAIを限定提供",
     "summary": "JAPAN AIは12月7日、CONOCと共同開発した「ミツモリAI」「ブザイAI」の提供開始を発表した。過去の見積書を使った概算提示と、請求書からの単価表作成を支援する。CONOC建設業クラウドの利用企業から対象を限定して提供し、順次拡大する。",
