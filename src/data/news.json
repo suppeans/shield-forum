@@ -1,5 +1,64 @@
 [
   {
+    "id": "karakuri-20261208-private-ai-service",
+    "title": "カラクリ、顧客管理環境で動かすプライベートAIの構築・運用を開始",
+    "summary": "カラクリは12月8日、企業向けプライベートAIの構築・運用サービスを正式に開始した。顧客が管理するクラウドの閉域環境や自社保有GPU上にAIを構築し、モデル選定から更新・保守まで支援する。",
+    "category": "cloud",
+    "source": "カラクリ株式会社",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000171.000025663.html",
+    "published_at": "2026-12-08T10:00:00+09:00",
+    "why_it_matters": "機密データを外部サービスに預けにくい国内企業にとって、AIの配置場所と運用支援を選ぶ材料となる。導入時には計算資源、権限管理、継続的なモデル更新を含めた運用設計が必要になる。",
+    "core_facts": [
+      "金融・製造・インフラなどの大手企業を対象に、AI Labのメニューとして提供する。",
+      "AWS・Azure・Google Cloudなどの顧客管理の閉域環境と、顧客保有のGPUサーバーに対応する。",
+      "初期評価・個別構築と、月額の継続運用プランを組み合わせる。",
+      "オープンLLMや音声AI、PC操作エージェントを対象とし、ガードレールの組み込みにも対応する。"
+    ],
+    "tags": [
+      "プライベートAI",
+      "閉域環境",
+      "AI運用"
+    ],
+    "priority": 3,
+    "published_time_known": true,
+    "image_url": null,
+    "featured": true,
+    "region": "japan",
+    "edition_date": "2026-12-08",
+    "collected_at": "2026-12-08T17:01:44+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "bak-20261208-preseries-a-cobak",
+    "title": "要件定義AIのバク、プレシリーズAで1億円を調達",
+    "summary": "バクは12月8日、DNX Capital、PKSHA Technology Capital、個人投資家2名から1億円を調達したと発表した。要件定義・保守を支援するAI「Cobak」の機能強化と採用、SIerなどへの導入拡大に充てる。",
+    "category": "startups",
+    "source": "株式会社バク",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000004.000181649.html",
+    "published_at": "2026-12-08T08:00:00+09:00",
+    "why_it_matters": "国内の開発支援AIへの投資が、コード生成だけでなく要件定義や保守にも広がる動きとなる。導入効果を判断するには、認識のずれや手戻りが実際にどれだけ減るかを検証する必要がある。",
+    "core_facts": [
+      "プレシリーズAの第三者割当増資で総額1億円を調達した。",
+      "創業からの累計調達額は、融資を含めて1.5億円となった。",
+      "CobakはSIer・パッケージベンダー向けに要件定義と保守を支援する。",
+      "FDE、エンジニア、PdM、QAアナリストなどの採用を進める。"
+    ],
+    "tags": [
+      "資金調達",
+      "開発支援AI",
+      "要件定義",
+      "採用"
+    ],
+    "priority": 3,
+    "published_time_known": true,
+    "image_url": null,
+    "featured": true,
+    "region": "japan",
+    "edition_date": "2026-12-08",
+    "collected_at": "2026-12-08T17:01:44+09:00",
+    "is_sample": false
+  },
+  {
     "id": "hashicorp-20261207-ci-security-update",
     "title": "HashiCorp、CIの不審な活動を調査、自動アップグレードの一時回避を推奨",
     "summary": "HashiCorpは12月7日付のHCSEC-2026-64で、CIシステムに関わる不審な活動を調査していると公表した。ビルド・署名・配布用の認証情報への不正アクセスの可能性を確認中で、公開済み製品が侵害された証拠は現時点で見つかっていない。",
