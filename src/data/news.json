@@ -1,5 +1,91 @@
 [
   {
+    "id": "hashicorp-20261207-ci-security-update",
+    "title": "HashiCorp、CIの不審な活動を調査、自動アップグレードの一時回避を推奨",
+    "summary": "HashiCorpは12月7日付のHCSEC-2026-64で、CIシステムに関わる不審な活動を調査していると公表した。ビルド・署名・配布用の認証情報への不正アクセスの可能性を確認中で、公開済み製品が侵害された証拠は現時点で見つかっていない。",
+    "category": "security",
+    "source": "HashiCorp",
+    "source_url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+    "published_at": "2026-12-07T00:00:00+09:00",
+    "published_time_known": false,
+    "why_it_matters": "Terraformなどを利用する国内の開発・運用組織にも関係する。署名や配布経路の信頼性を調査中のため、公式の続報を確認しながら更新方法と依存関係の管理を見直す必要がある。",
+    "core_facts": [
+      "12月5日にCIに関する不審な活動を特定し、調査と封じ込めを開始した。",
+      "公開済みのコミュニティ版・企業向けリリースが侵害された証拠は見つかっていないが、調査は継続中。",
+      "予防措置として新規リリースを制限し、影響し得る認証情報の交換を進めている。",
+      "利用者にログ確認、依存関係の固定、公式配布経路の利用と、自動アップグレードの一時回避を推奨した。"
+    ],
+    "tags": [
+      "サプライチェーン",
+      "CI",
+      "Terraform",
+      "セキュリティ調査"
+    ],
+    "priority": 1,
+    "region": "global",
+    "image_url": null,
+    "featured": true,
+    "edition_date": "2026-12-08",
+    "collected_at": "2026-12-08T09:04:09+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "ipa-20261207-ods-foundation-mou",
+    "title": "IPAとLinux Foundation、ODS推進組織の設立に向け覚書",
+    "summary": "IPAとLinux Foundationは12月7日、分散データ管理技術Open Data Spacesの共同推進と、推進組織の設立に向けた覚書を発表した。技術仕様とOSSを中立的に運営する体制を検討する段階で、設立時期や創設メンバーは別途公表する。",
+    "category": "policy",
+    "source": "情報処理推進機構（IPA）",
+    "source_url": "https://www.ipa.go.jp/pressrelease/2026/press20261207.html",
+    "published_at": "2026-12-07T00:00:00+09:00",
+    "published_time_known": false,
+    "why_it_matters": "日本発のデータ連携技術を国際的なOSS運営へつなぐ動きとなる。組織が管理権限を維持しながらAIにデータを利用させる基盤として、仕様と参加体制の具体化が注目される。",
+    "core_facts": [
+      "LF傘下のDirected FundとしてOpen Data Spaces Foundation（仮称）の設立を目指す。",
+      "普及活動、組織構造、技術プロジェクト、設立ロードマップの4分野で協力する。",
+      "設立時期、創設メンバー、ガバナンスの詳細は今後発表する。"
+    ],
+    "tags": [
+      "データ連携",
+      "OSS",
+      "Open Data Spaces"
+    ],
+    "priority": 2,
+    "region": "japan",
+    "image_url": null,
+    "featured": true,
+    "edition_date": "2026-12-08",
+    "collected_at": "2026-12-08T09:04:09+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "renewer-20261207-fde-bpr-training",
+    "title": "Renewer、業務分析と要件定義を学ぶFDE向け研修を開始",
+    "summary": "Renewerは12月7日、「メボシ FDE・BPR人材育成プログラム」の提供を開始した。IT・BPO・コンサルティング企業向けに、業務記録を使った模擬案件で、相談から要件の合意までを約1.5カ月・全6回で学ぶ。",
+    "category": "careers",
+    "source": "株式会社Renewer",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000038.000139254.html",
+    "published_at": "2026-12-07T13:10:00+09:00",
+    "published_time_known": true,
+    "why_it_matters": "国内企業のAI導入では、実装力に加えて現場の業務を整理し、自動化の範囲を合意する力が必要になる。上流工程を学ぶ研修の選択肢として、実案件への適用力をどう評価するかが重要になる。",
+    "core_facts": [
+      "業務可視化AIメボシの記録を教材とし、提供企業が顧客役を務める。",
+      "期間は約1.5カ月、週1回・全6回。個人または2〜3名のチームで受講する。",
+      "最終成果物の審査合格者を同社が認定し、実案件の伴走支援はオプションで提供する。"
+    ],
+    "tags": [
+      "FDE",
+      "要件定義",
+      "AI人材育成"
+    ],
+    "priority": 3,
+    "region": "japan",
+    "image_url": null,
+    "featured": true,
+    "edition_date": "2026-12-08",
+    "collected_at": "2026-12-08T09:04:09+09:00",
+    "is_sample": false
+  },
+  {
     "id": "nedo-20261207-joint2-packaging",
     "title": "NEDOとレゾナック、先端半導体パッケージの一体評価基盤を構築",
     "summary": "NEDOは12月7日、国内14社が参加するJOINT2で、微細接合・配線と大型基板の技術を組み合わせて評価する基盤を構築したと発表した。材料や装置を横断して検証する研究開発成果で、量産開始の発表ではない。",
