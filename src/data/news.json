@@ -1,5 +1,35 @@
 [
   {
+    "id": "sbi-bs-20261209-shonintime-mcp",
+    "title": "SBIビジネス・ソリューションズ、承認TIMEにMCP対応のAI連携を追加",
+    "summary": "SBIビジネス・ソリューションズは12月9日、ワークフローシステム「承認TIME」のAI連携オプションを提供開始した。MCP対応のAIチャットから、申請書の作成・提出、承認・差戻し、文書検索などを行える。利用するAIツールの契約プランによっては使えない場合がある。",
+    "category": "dx",
+    "source": "SBIビジネス・ソリューションズ株式会社",
+    "source_url": "https://www.sbigroup.co.jp/news/pr/pdf/2026/1209_a.pdf",
+    "published_at": "2026-12-09T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "国内企業の稟議業務で、AIとの対話を既存ワークフローの操作につなげる動きとなる。申請や承認という業務処理を伴うため、導入時には操作権限、内容確認、履歴の点検方法を整える必要がある。",
+    "core_facts": [
+      "Claude、ChatGPT、Microsoft Copilotなど、MCPに対応したAIチャットとの連携を案内した。",
+      "申請書・報告書の作成と提出、承認・差戻し・保留、申請状況や履歴の確認に対応する。",
+      "文書検索と、参照権限が付与された文書の閲覧が可能。",
+      "自律的に業務を支援するAIエージェント機能は今後開発する計画で、提供時期は未定。"
+    ],
+    "tags": [
+      "MCP",
+      "ワークフロー",
+      "申請承認",
+      "業務AI"
+    ],
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-10",
+    "collected_at": "2026-12-10T01:00:39+09:00",
+    "is_sample": false
+  },
+  {
     "id": "apcom-20261209-datadog-cloud-soc",
     "title": "エーピーコミュニケーションズ、DatadogによるクラウドSOCを提供開始",
     "summary": "エーピーコミュニケーションズは12月9日、Datadog Cloud SIEMを使うクラウドSOCサービスを開始した。監視基盤の設計から24時間365日の監視・通知、初動対応まで支援する。アカウント停止や通信遮断は顧客の承認に基づいて実行する。",
