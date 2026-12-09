@@ -1,5 +1,35 @@
 [
   {
+    "id": "pasona-20261208-db-security-check",
+    "title": "パソナデータ＆デザイン、MySQL・MariaDBなどの安全設定診断を開始",
+    "summary": "パソナグループは12月8日、パソナデータ＆デザインがデータベースのセキュリティ基礎診断を開始したと発表した。利用企業の設定情報と運用回答を基に点検し、レポートとオンライン説明を提供する。無料診断は1社1環境が対象で、受付は2027年3月31日まで。",
+    "category": "security",
+    "source": "株式会社パソナグループ",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000002361.000016751.html",
+    "published_at": "2026-12-08T10:30:00+09:00",
+    "published_time_known": true,
+    "image_url": null,
+    "why_it_matters": "国内企業がデータベースの更新管理や権限設定を点検する選択肢となる。設定情報と回答に基づく診断のため、実際の攻撃への耐性をどう検証するかは別途確認する必要がある。",
+    "core_facts": [
+      "対象はMySQL、MariaDB、Amazon RDS for MySQL、Amazon Aurora MySQL。",
+      "更新管理、認証・権限、通信・データ保護、監査・異常検知、バックアップ・復旧の5領域・100項目で点検する。",
+      "診断レポートに加え、専門技術者がオンラインで評価と改善点を説明する。",
+      "無料診断は2027年3月31日受付まで、1社につき1環境。バージョンや構成によっては診断できない。"
+    ],
+    "tags": [
+      "データベース",
+      "セキュリティ診断",
+      "MySQL",
+      "MariaDB"
+    ],
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-09",
+    "collected_at": "2026-12-09T09:05:45+09:00",
+    "is_sample": false
+  },
+  {
     "id": "nedo-20261208-cybersecurity-challenge-preview",
     "title": "NEDO、AIエージェントの統制など3分野でサイバーセキュリティ懸賞公募を予告",
     "summary": "NEDOは12月8日、次世代サイバーセキュリティ技術を募る懸賞型プログラムの公募を予告した。AIによる防御、AIエージェントの監視・統制、脆弱性対応の高度化が対象。募集は12月下旬から約3カ月の予定で、受付はまだ始まっていない。",
