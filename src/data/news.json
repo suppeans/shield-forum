@@ -1,5 +1,35 @@
 [
   {
+    "id": "scsk-20261210-piace-gateway",
+    "title": "SCSK、Swift API接続基盤「PIACE Gateway」を2027年1月に提供予定",
+    "summary": "SCSKは12月10日、金融機関・企業の既存システムとSwift APIをつなぐ「PIACE Gateway」を発表した。2027年1月から提供する予定で、国際決済分野の統合ブランド「PIACE」の第一弾となる。接続機能を共通化し、業務システムごとの開発負担を減らすことを目指す。",
+    "category": "business",
+    "source": "SCSK株式会社",
+    "source_url": "https://www.scsk.jp/news/2026/pdf/20261210.pdf",
+    "published_at": "2026-12-10T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "国内の金融機関や金融システムを開発するIT企業にとって、既存資産を維持しながら国際決済APIを導入する選択肢となる。対応システムと接続範囲は段階的に拡大する計画のため、自社環境への適用条件の確認が必要になる。",
+    "core_facts": [
+      "Swift APIへの接続機能を共通基盤として提供する計画。提供開始予定は2027年1月。",
+      "送金情報の事前確認、マネーロンダリング対策、送金状況・着金結果の追跡を行うAPIへの対応を予定する。",
+      "既存システムとの連携は、まずSCSKのSwiftドキュメント管理システム「iSCS」を対象とする。",
+      "デジタルアセットやAI活用サービスとの連携は今後の構想で、今回の提供開始済み機能ではない。"
+    ],
+    "tags": [
+      "金融システム",
+      "Swift API",
+      "国際決済",
+      "提供予定"
+    ],
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-11",
+    "collected_at": "2026-12-11T01:01:51+09:00",
+    "is_sample": false
+  },
+  {
     "id": "nedo-sumitomo-20261210-n-polar-gan",
     "title": "NEDOと住友電工、次世代基地局向け窒素極性GaNの実用化技術を開発",
     "summary": "NEDOと住友電工は12月10日、次世代基地局向けGaN HEMTの信頼性・量産性を高める技術を発表した。窒素極性GaNの特性変動を抑え、ウェハ内の均一性を改善。増幅器の実機で400MHz帯域の負荷変調動作を実証した。商用提供の発表ではなく、実用化に向けた開発を続ける。",
