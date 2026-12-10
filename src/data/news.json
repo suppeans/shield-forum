@@ -1,5 +1,35 @@
 [
   {
+    "id": "nodejs-20261209-december-security-release",
+    "title": "Node.js、22・24・26系の安全性更新を公開、17件の脆弱性を修正",
+    "summary": "Node.jsプロジェクトは12月9日、22.24.0、24.24.0、26.15.0を公開した。12月2日に予告していた安全性更新の正式リリースで、HTTP/2サーバーの停止やTLS認証の回避につながる問題など17件に対応する。",
+    "category": "security",
+    "source": "Node.jsプロジェクト",
+    "source_url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+    "published_at": "2026-12-09T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "Node.jsを使う国内のWebサービスや開発基盤にも関わる更新となる。利用系列だけでなく、TLSやHTTP/2の構成、配布元が修正版を提供しているかを確認し、動作検証を経て更新する必要がある。",
+    "core_facts": [
+      "修正版は22.24.0、24.24.0、26.15.0。公式告知は12月9日付で提供開始を明示した。",
+      "修正対象は深刻度Highが4件、Mediumが12件、Lowが1件。",
+      "HTTP/2の特定のファイル応答処理で、未認証の遠隔クライアントによりサーバーが停止する問題を修正した。",
+      "TLSの証明書検証やセッション再開、Permission Modelなどの問題に対応し、依存コンポーネントも更新した。"
+    ],
+    "tags": [
+      "Node.js",
+      "脆弱性修正",
+      "TLS",
+      "HTTP/2"
+    ],
+    "featured": true,
+    "priority": 1,
+    "region": "global",
+    "edition_date": "2026-12-10",
+    "collected_at": "2026-12-10T09:08:55+09:00",
+    "is_sample": false
+  },
+  {
     "id": "sbi-bs-20261209-shonintime-mcp",
     "title": "SBIビジネス・ソリューションズ、承認TIMEにMCP対応のAI連携を追加",
     "summary": "SBIビジネス・ソリューションズは12月9日、ワークフローシステム「承認TIME」のAI連携オプションを提供開始した。MCP対応のAIチャットから、申請書の作成・提出、承認・差戻し、文書検索などを行える。利用するAIツールの契約プランによっては使えない場合がある。",
