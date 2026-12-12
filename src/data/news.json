@@ -1,5 +1,35 @@
 [
   {
+    "id": "lineworks-20261211-aistudio-plans-update",
+    "title": "LINE WORKS AiStudio、組織単位の3プランへ刷新　画像生成にも対応",
+    "summary": "LINE WORKSは12月11日、生成AI基盤「AiStudio」の料金と機能を更新したと発表した。ID数に応じた料金から組織単位の利用枠へ変更し、チーム・ビジネス・エンタープライズの3プランを提供する。画像生成やAIモデルの選択にも対応した。",
+    "category": "ai",
+    "source": "LINE WORKS株式会社",
+    "source_url": "https://line-works.com/pr/20261211/",
+    "published_at": "2026-12-11T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "国内企業が部署単位から生成AIを導入する際、人数と利用量を分けて費用を検討できる変更となる。契約期間による価格差やトークン上限、社内データの参照範囲を確認することが運用上のポイントになる。",
+    "core_facts": [
+      "チームプランは税別で年額契約が月9,800円、月額契約が月11,760円。組織全体の利用枠は1,000万トークン。",
+      "AIツールメニューに画像生成と文章の書き換えを追加した。",
+      "AIチャットからGPT系とGemini系のモデルを選択できる。",
+      "LINE WORKS Driveのフォルダ選択と、掲示板・ノートの添付ファイルの参照に対応した。"
+    ],
+    "tags": [
+      "生成AI",
+      "料金改定",
+      "画像生成",
+      "業務支援"
+    ],
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-13",
+    "collected_at": "2026-12-13T00:57:47+09:00",
+    "is_sample": false
+  },
+  {
     "published_time_known": false,
     "image_url": null,
     "featured": true,
