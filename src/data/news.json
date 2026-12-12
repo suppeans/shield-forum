@@ -3,6 +3,65 @@
     "published_time_known": false,
     "image_url": null,
     "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-12",
+    "collected_at": "2026-12-12T16:59:44+09:00",
+    "is_sample": false,
+    "id": "mitsuifudosan-risea-20261211-quantum-initiative",
+    "title": "三井不動産とRISE-A、量子技術の産業連携を始動　日本橋に新拠点を計画",
+    "summary": "三井不動産とRISE-Aは12月11日、量子技術の研究と産業をつなぐ「RISE-A Quantum Initiative」を発表した。半導体分野の企業ネットワークを活かし、用途開拓や事業化に向けた交流を進める。東京ミッドタウン日本橋の新たな共創拠点は2027年度内の開設を予定する。",
+    "category": "business",
+    "source": "三井不動産・RISE-A",
+    "source_url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1211/",
+    "published_at": "2026-12-11T00:00:00+09:00",
+    "why_it_matters": "国内の半導体関連企業と量子技術の研究機関が、材料・製造装置・実装などの接点を探る機会となる。交流の枠組みが具体的な共同開発や顧客の課題解決につながるかが今後の焦点になる。",
+    "core_facts": [
+      "量子技術をつくる企業・研究機関と、利用する企業、公的支援機関などの連携を促す。",
+      "産学の有識者による助言組織を設け、産総研G-QuATセンター長の益一哉氏がChairmanに就く。",
+      "新拠点ではサービスオフィスと交流機能を拡充する予定で、現時点で開設済みではない。"
+    ],
+    "tags": [
+      "量子技術",
+      "半導体",
+      "産学連携",
+      "日本橋"
+    ]
+  },
+  {
+    "published_time_known": true,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-12",
+    "collected_at": "2026-12-12T16:59:44+09:00",
+    "is_sample": false,
+    "id": "querypie-20261211-ai-gateway-japan",
+    "title": "QueryPie、AIの接続先・権限・予算を管理するGatewayを日本で提供開始",
+    "summary": "QueryPie AIは12月11日、「QueryPie AI Gateway」を日本企業向けに提供開始した。AIクライアントとLLM・MCPツールの間で接続先、利用権限、見積コスト、ログを管理する。機密情報の点検は保存ログの事後スキャンであり、送信前の遮断には対応しない。",
+    "category": "ai",
+    "source": "QueryPie AI合同会社",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000012.000166345.html",
+    "published_at": "2026-12-11T13:30:00+09:00",
+    "why_it_matters": "複数の開発支援AIを使う国内企業が、個別に配布していたAPIキーや利用費用を管理する選択肢となる。予算管理と情報漏えい防止では制御範囲が異なるため、自社の送信前検査の要件と照らし合わせる必要がある。",
+    "core_facts": [
+      "プロバイダーのAPIキーをGatewayで保管し、利用者は個人別のキーで接続する。",
+      "予算上限超過後の新たな要求を送信前に拒否する。価格情報のないモデルの費用は予算消費に反映されない。",
+      "DLPは保存ログの最後のユーザー入力テキストを対象とし、送信前の検査・拒否・マスキングには対応しない。",
+      "クラウドとセルフホストに対応し、料金は利用規模と構成に応じた個別見積もり。"
+    ],
+    "tags": [
+      "AIガバナンス",
+      "MCP",
+      "コスト管理",
+      "国内提供"
+    ]
+  },
+  {
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
     "priority": 1,
     "region": "japan",
     "edition_date": "2026-12-12",
