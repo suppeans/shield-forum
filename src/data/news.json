@@ -1,5 +1,64 @@
 [
   {
+    "published_at": "2026-12-11T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-13",
+    "collected_at": "2026-12-13T08:55:52+09:00",
+    "is_sample": false,
+    "id": "nco-20261211-critical-infrastructure-exercise",
+    "title": "国家サイバー統括室、重要インフラ16分野の合同演習に1,000超の組織が参加",
+    "summary": "国家サイバー統括室は12月11日、前日に開催した2026年度「全分野一斉演習」の実施結果を公表した。重要インフラ16分野の事業者や所管省庁など、過去最多となる1,000以上の組織が参加し、事案対応体制と関係機関との連携を検証した。",
+    "category": "security",
+    "source": "国家サイバー統括室",
+    "source_url": "https://www.cyber.go.jp/pdf/policy/infra/NCO_enshu_20261211.pdf",
+    "why_it_matters": "国内の重要インフラを支えるIT運用では、組織内の対処に加えて事業者・省庁間の連絡が必要になる。演習で見つかった課題を経営層と共有し、手順や役割分担の改善へ結びつけることが重要となる。",
+    "core_facts": [
+      "演習の開催日は12月10日で、実施報告は12月11日付。",
+      "今年度は21回目。重要インフラ全16分野の事業者、所管省庁、関連機関が参加した。",
+      "最近の脅威動向を踏まえたシナリオで、自組織の事案対応体制の有効性を検証した。"
+    ],
+    "tags": [
+      "重要インフラ",
+      "サイバー演習",
+      "事案対応",
+      "官民連携"
+    ]
+  },
+  {
+    "published_at": "2026-12-11T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-13",
+    "collected_at": "2026-12-13T08:55:52+09:00",
+    "is_sample": false,
+    "id": "nttdata-20261211-shinkin-litron-finposs",
+    "title": "NTTデータ、信用金庫向け共同利用型の生成AIを提供　42金庫が利用",
+    "summary": "NTTデータは12月11日、しんきん共同センターに「LITRON Generative Assistant on finposs」を提供したと発表した。信用金庫向けの提供は11月16日に始まり、12月1日時点で42金庫が利用。規程の検索や問い合わせ対応、文書作成を支援する。",
+    "category": "dx",
+    "source": "株式会社NTTデータ",
+    "source_url": "https://www.nttdata.com/global/ja/news/release/2026/121100/",
+    "why_it_matters": "地域金融機関が個別にAI環境を構築する負担を抑え、共同基盤で導入する事例となる。共通文書と各金庫の内部資料を適切に管理し、回答の根拠や業務での利用方法を確認する運用が重要になる。",
+    "core_facts": [
+      "しんきん共同システム利用金庫向けの共同利用サービスとして提供する。",
+      "同社によると、共同システムの基盤を活用し、FISC安全対策基準に準拠する。",
+      "RAGにより内部規程やFAQを参照し、根拠となる文書とともに回答を提示する。",
+      "音声を使った議事録作成や既存システムとの連携は、今後の機能拡充の検討事項。"
+    ],
+    "tags": [
+      "金融DX",
+      "生成AI",
+      "共同利用",
+      "RAG"
+    ]
+  },
+  {
     "id": "lineworks-20261211-aistudio-plans-update",
     "title": "LINE WORKS AiStudio、組織単位の3プランへ刷新　画像生成にも対応",
     "summary": "LINE WORKSは12月11日、生成AI基盤「AiStudio」の料金と機能を更新したと発表した。ID数に応じた料金から組織単位の利用枠へ変更し、チーム・ビジネス・エンタープライズの3プランを提供する。画像生成やAIモデルの選択にも対応した。",
