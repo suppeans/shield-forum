@@ -1,5 +1,34 @@
 [
   {
+    "id": "gomumari-20261213-development-quality-bpo",
+    "title": "ゴムマリ、不具合票の分析など開発・品質向けAI業務支援を5種追加",
+    "summary": "ゴムマリは12月13日、専門業務AI-BPOに開発・品質分野の5メニューを追加した。不具合票や品質トラブル記録の分析、検査記録の電子化、翻訳メモリ・用語集の作成を受託し、分類結果や確認が必要な項目を納品する。",
+    "category": "development",
+    "source": "ゴムマリ株式会社",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000210.000185093.html",
+    "published_at": "2026-12-13T09:00:00+09:00",
+    "published_time_known": true,
+    "image_url": null,
+    "why_it_matters": "国内の開発・品質保証部門が、案件ごとに分散した記録を横断して見直す選択肢となる。委託時には機密データの扱い、分類基準、判断を保留する条件を確認し、分析結果を人が業務改善へつなげる必要がある。",
+    "core_facts": [
+      "不具合票はAIで類型を分類し、抽出した票を別のAIでも確認する。判断が割れた票は担当者が原文を確認する。",
+      "不具合票の分類一覧、分布レポート、根拠を付けた要確認一覧を納品する。",
+      "不具合票500枚を分析する場合の料金例は20万円、期間例はデータがそろった日から2週間。条件により変動する。"
+    ],
+    "tags": [
+      "AI活用",
+      "品質保証",
+      "不具合分析",
+      "業務委託"
+    ],
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-14",
+    "collected_at": "2026-12-14T01:01:27+09:00",
+    "is_sample": false
+  },
+  {
     "published_at": "2026-12-11T00:00:00+09:00",
     "published_time_known": false,
     "image_url": null,
