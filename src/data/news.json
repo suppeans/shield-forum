@@ -1,5 +1,34 @@
 [
   {
+    "id": "scsk-20261215-nebulashift-ai-ready-aws",
+    "title": "SCSK、業務データの関係をつなぐ「AI-Readyデータ基盤」AWS版を発表",
+    "summary": "SCSKは12月15日、企業内に分散するデータを業務上の関係性に沿って結び付ける「NebulaShift AI-Readyデータ基盤」のAWS版を発表した。提供開始日は12月9日。AIの回答の根拠や推論経路を確認できるようにし、導入効果の評価も支援する。",
+    "category": "cloud",
+    "source": "SCSK株式会社",
+    "source_url": "https://www.scsk.jp/news/2026/pdf/20261215i.pdf",
+    "published_at": "2026-12-15T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "日本企業がAIを本番業務へ組み込む際には、分散したデータの整備と回答の根拠確認が課題になる。業務上の関係性を定義し、利用後も検証する仕組みは、導入部門と経営層が効果を評価する手掛かりとなる。",
+    "core_facts": [
+      "12月15日付の公告で、AWS版の提供開始日を12月9日としている。",
+      "AWSのオントロジーソリューション「Context Ontology Accelerator」などを活用し、データを業務の関係性やルールに沿って関連付ける。",
+      "SCSKがAWS上で運用・管理し、顧客ごとにデータを分離して扱う。既存の保管場所から接続して利用できる。"
+    ],
+    "tags": [
+      "AWS",
+      "データ基盤",
+      "オントロジー",
+      "生成AI"
+    ],
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-16",
+    "collected_at": "2026-12-16T01:05:14+09:00",
+    "is_sample": false
+  },
+  {
     "id": "ipa-20261214-exam-application-start-change",
     "title": "IPA、後期の高度・支援士試験の申込開始を2027年2月3日に変更",
     "summary": "IPAは12月14日、2026年度後期の高度試験4区分と情報処理安全確保支援士試験の申込受付開始を、2027年1月27日から2月3日に変更すると発表した。前期の申込開始直後にアクセスが集中したことを踏まえた対応で、受付終了日と試験実施期間は変わらない。",
