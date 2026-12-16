@@ -1,5 +1,34 @@
 [
   {
+    "id": "canon-its-20261216-webperformer-nx-expert",
+    "title": "キヤノンITS、WebPerformer-NXの構想・開発を支える伴走サービスを開始",
+    "summary": "キヤノンITソリューションズは12月16日、クラウド型ローコード開発基盤「WebPerformer-NX」向けのエキスパートサービスを開始した。生成AIを使った画面の試作、検証用アプリの構築、実践研修、開発手順の標準化を支援し、必要なメニューを個別に選べる。",
+    "category": "development",
+    "source": "キヤノンITソリューションズ株式会社",
+    "source_url": "https://www.canon-its.co.jp/corporate/newsrelease/2026/pr-1216",
+    "published_at": "2026-12-16T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "国内企業の内製開発では、利用部門と開発部門が完成イメージを共有し、導入前に業務への適合性を確かめることが重要になる。試作や実践研修と開発手順の整備を組み合わせることで、ツール導入後の活用を進める選択肢となる。",
+    "core_facts": [
+      "提供開始日は2026年12月16日。4つの支援メニューは単独でも利用できる。",
+      "画面の試作では要望を聞き取り、生成AIで画面イメージを作成し、意見を反映して画面遷移を確認できる形にする。",
+      "PoC構築支援は税別35万円からで、内容により価格が変わる。実際の業務を想定したデータで効果や使い勝手を検証する。"
+    ],
+    "tags": [
+      "ローコード開発",
+      "生成AI",
+      "内製化",
+      "PoC"
+    ],
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-17",
+    "collected_at": "2026-12-17T00:59:13+09:00",
+    "is_sample": false
+  },
+  {
     "id": "scsk-20261215-nebulashift-ai-ready-aws",
     "title": "SCSK、業務データの関係をつなぐ「AI-Readyデータ基盤」AWS版を発表",
     "summary": "SCSKは12月15日、企業内に分散するデータを業務上の関係性に沿って結び付ける「NebulaShift AI-Readyデータ基盤」のAWS版を発表した。提供開始日は12月9日。AIの回答の根拠や推論経路を確認できるようにし、導入効果の評価も支援する。",
