@@ -1,5 +1,118 @@
 [
   {
+    "id": "digital-agency-20261217-ai-development-guide",
+    "title": "デジタル庁、政府システム向けAI駆動開発ガイドブックを公表",
+    "summary": "デジタル庁は12月17日、政府情報システムの開発でAIを活用するための「AI駆動開発実践ガイドブック」（DS-930）を公表した。開発作業をAIに任せる場合も、人が判断と責任を担う方針を示し、調達や品質管理の実務を整理している。",
+    "category": "policy",
+    "source": "デジタル庁",
+    "source_url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+    "published_at": "2026-12-17T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "政府案件を受託する国内IT企業にとって、AIの利用範囲や記録、成果物の確認方法を発注者とすり合わせる際の参考になる。民間開発でも、機密情報の扱いやAIへの権限付与を見直す材料となる。",
+    "core_facts": [
+      "機密性に応じた入力情報の扱い、発注者と受託者の分担、契約で定める事項を整理した。",
+      "工程別のプロンプト22例や設定例、5種類のチェックリストを示す構成としている。",
+      "品質の基準は人が定め、実装を担ったAIとは別の仕組みで検証する考え方を示している。"
+    ],
+    "tags": [
+      "AI駆動開発",
+      "政府情報システム",
+      "品質管理"
+    ],
+    "featured": true,
+    "priority": 2,
+    "region": "japan",
+    "edition_date": "2026-12-17",
+    "collected_at": "2026-12-17T17:01:04+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "nec-20261217-cloudbase-sales",
+    "title": "NEC、Cloudbaseの販売を開始　導入支援と日本語の運用支援を提供",
+    "summary": "NECは12月17日、NECセキュリティとCloudbase社との協業により、クラウドの設定不備や脆弱性をまとめて把握する「Cloudbase」の販売を12月14日に始めたと発表した。製品ライセンスに加え、導入支援と一次保守窓口を含む技術サポートを提供する。",
+    "category": "security",
+    "source": "日本電気株式会社",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000001504.000078149.html",
+    "published_at": "2026-12-17T11:00:00+09:00",
+    "published_time_known": true,
+    "image_url": null,
+    "why_it_matters": "複数クラウドを使う国内企業では、検出されたリスクを担当部署へ届け、修正につなげる運用が課題になる。日本語の修正手順と導入後の窓口を組み合わせることで、対応体制を整える選択肢が広がる。",
+    "core_facts": [
+      "12月17日付の公告で、販売開始日を12月14日としている。",
+      "AWS、Microsoft Azure、Google Cloud、Oracle Cloudなどのリスクを統合管理する。",
+      "日本語の解説や修正手順を提示し、部署・プロジェクト単位で管理や通知ができる。"
+    ],
+    "tags": [
+      "クラウドセキュリティ",
+      "CNAPP",
+      "運用支援"
+    ],
+    "featured": true,
+    "priority": 2,
+    "region": "japan",
+    "edition_date": "2026-12-17",
+    "collected_at": "2026-12-17T17:01:04+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "ryosan-ryoyo-20261217-robot-lab",
+    "title": "リョーサン菱洋、御茶ノ水にフィジカルAIの開発・体験拠点を開設",
+    "summary": "リョーサン菱洋は12月17日、製造業などを対象とする「お茶の水ロボットラボ」の開設を発表した。ヒューマノイドやシミュレーション環境をそろえ、専任チームが活用戦略の検討からPoC、導入計画の策定まで支援する。",
+    "category": "ai",
+    "source": "リョーサン菱洋株式会社",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000034.000123293.html",
+    "published_at": "2026-12-17T12:00:00+09:00",
+    "published_time_known": true,
+    "image_url": null,
+    "why_it_matters": "国内製造業がロボットとAIの組み合わせを実機で確かめ、自社の工程に適した用途を検討する場となる。導入判断では、実証結果を基に安全性や現場での運用条件を具体化することが求められる。",
+    "core_facts": [
+      "東京都千代田区外神田に設けた拠点で、企業向けの事前予約制となる。",
+      "AGIBOT G2などのヒューマノイド、協働ロボット、5指ハンド、NVIDIA Isaac Simなどを用意する。",
+      "施設の一部改装を予定しており、設備や展示内容は変更される場合がある。"
+    ],
+    "tags": [
+      "フィジカルAI",
+      "ロボット",
+      "製造業",
+      "PoC"
+    ],
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-17",
+    "collected_at": "2026-12-17T17:01:04+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "rakus-20261217-ai-expense-split",
+    "title": "楽楽精算、AI伝票作成を拡充　カード決済の分割や複数領収書に対応",
+    "summary": "ラクスは12月17日、「楽楽精算」の伝票作成AIエージェントを更新した。税率などが異なる費用の一括カード決済や、1件の決済で複数の領収書が発行される取引に対応し、伝票作成前に金額の一致も確認する。",
+    "category": "dx",
+    "source": "株式会社ラクス",
+    "source_url": "https://www.rakus.co.jp/rakurakucloud/seisan/news/news261217.php",
+    "published_at": "2026-12-17T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "国内企業の経費精算で発生する、決済額を費用別に分ける作業を減らす機能となる。複数領収書の関連付けは申請者が行うため、利用部門への操作案内や確認手順の整備も必要になる。",
+    "core_facts": [
+      "異なる金額を分ける機能は、金額が2件まで登録された領収書が対象となる。",
+      "複数の領収書と1件のカード明細の関連付けは、申請者による画面操作が必要となる。",
+      "PCとスマートフォンアプリで利用できる。AIエージェントと電子帳簿保存法オプションの契約、カード連携の利用が条件となる。"
+    ],
+    "tags": [
+      "経費精算",
+      "AIエージェント",
+      "業務効率化"
+    ],
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-17",
+    "collected_at": "2026-12-17T17:01:04+09:00",
+    "is_sample": false
+  },
+  {
     "id": "kioxia-20261216-eg8-client-ssd",
     "title": "キオクシア、PCIe 5.0対応のQLCクライアントSSD「EG8」を開発",
     "summary": "キオクシアは12月16日、第8世代BiCS FLASHのQLCメモリを採用したクライアントSSD「EG8シリーズ」の開発を発表した。PCIe 5.0に対応し、DRAMを搭載しない設計を採る。搭載PCの量産出荷は2027年第1四半期から順次始まる見込み。",
