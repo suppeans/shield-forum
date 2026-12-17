@@ -1,5 +1,34 @@
 [
   {
+    "id": "kioxia-20261216-eg8-client-ssd",
+    "title": "キオクシア、PCIe 5.0対応のQLCクライアントSSD「EG8」を開発",
+    "summary": "キオクシアは12月16日、第8世代BiCS FLASHのQLCメモリを採用したクライアントSSD「EG8シリーズ」の開発を発表した。PCIe 5.0に対応し、DRAMを搭載しない設計を採る。搭載PCの量産出荷は2027年第1四半期から順次始まる見込み。",
+    "category": "semiconductors",
+    "source": "キオクシア株式会社",
+    "source_url": "https://www.kioxia.com/ja-jp/business/news/2026/20261216-1.html",
+    "published_at": "2026-12-16T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "国内PCメーカーや法人向け端末の調達では、ストレージの速度だけでなく電力効率やコストも評価対象となる。QLCとDRAM非搭載の構成でPCIe 5.0へ移行する製品として、今後の搭載機種と実環境での性能が注目される。",
+    "core_facts": [
+      "容量は512GB、1024GB、2048GBで、M.2の2230・2242・2280サイズを用意する。",
+      "同社試験環境の2048GBモデルでは、読み出し最大10.3GB/秒、書き込み最大10GB/秒としている。実際の速度はシステムや条件で変わる。",
+      "2027年1月6〜8日のCES 2027で展示予定。搭載PCの量産出荷は2027年第1四半期から順次開始される見込み。"
+    ],
+    "tags": [
+      "SSD",
+      "QLC",
+      "PCIe 5.0",
+      "半導体"
+    ],
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-17",
+    "collected_at": "2026-12-17T09:04:05+09:00",
+    "is_sample": false
+  },
+  {
     "id": "canon-its-20261216-webperformer-nx-expert",
     "title": "キヤノンITS、WebPerformer-NXの構想・開発を支える伴走サービスを開始",
     "summary": "キヤノンITソリューションズは12月16日、クラウド型ローコード開発基盤「WebPerformer-NX」向けのエキスパートサービスを開始した。生成AIを使った画面の試作、検証用アプリの構築、実践研修、開発手順の標準化を支援し、必要なメニューを個別に選べる。",
