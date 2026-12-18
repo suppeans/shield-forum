@@ -1,5 +1,34 @@
 [
   {
+    "id": "renesas-20261218-aras-acquisition-agreement",
+    "title": "ルネサス、Aras買収で契約　設計から製造までのデータ連携を強化へ",
+    "summary": "ルネサスは12月18日、製品ライフサイクル管理（PLM）を手がける米Arasを買収する契約を締結したと発表した。取得額は調整前で22億5,000万米ドル。規制当局の承認などを条件に、2027年上半期の完了を予定する。",
+    "category": "business",
+    "source": "ルネサス エレクトロニクス株式会社",
+    "source_url": "https://www.renesas.com/ja/about/newsroom/renesas-acquire-aras-connect-product-data-design-manufacturing-through-digital-thread",
+    "published_at": "2026-12-18T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "国内製造業の設計・製造データをつなぐソフトウェア領域へ、半導体企業の事業範囲が広がる動きとなる。既存システムとの連携や設計変更の追跡を整えることは、製品開発の効率化とAI活用に向けたデータ整備にも関わる。",
+    "core_facts": [
+      "子会社を通じ、Arasの発行済普通株式を全て現金で取得する予定。取得金額は完了時に慣例的な調整を行う。",
+      "Arasの基盤は要求仕様、部品表、承認、設計変更などを製品ライフサイクル全体で関連付ける。",
+      "短期的にはAltium製品群の電子機器ライフサイクル管理機能を強化し、将来はRenesas 365の対象拡大も計画する。"
+    ],
+    "tags": [
+      "ルネサス",
+      "PLM",
+      "企業買収",
+      "製造業DX"
+    ],
+    "featured": true,
+    "priority": 2,
+    "region": "japan",
+    "edition_date": "2026-12-19",
+    "collected_at": "2026-12-19T01:01:00+09:00",
+    "is_sample": false
+  },
+  {
     "id": "mhlw-20261218-care-systems-unauthorized-access",
     "title": "厚労省、介護関連システムへの不正アクセスを公表　電子請求などが停止",
     "summary": "厚生労働省は12月18日、介護サービス情報公表システムの脆弱性を介し、電子請求受付システムに384のIDで不正アクセスがあったと発表した。関連システムは12月12日から停止しており、再構築やパスワード初期化などを進める。",
