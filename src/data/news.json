@@ -1,5 +1,92 @@
 [
   {
+    "id": "nii-sakana-20261225-fugu-llm-jp-agreement",
+    "title": "NIIとSakana AI、国産LLMをFuguに組み込む共同開発へ",
+    "summary": "NIIとSakana AIは12月25日、LLM-jpモデルと複数モデルを協調させる「Sakana Fugu」を連携するAIシステムの開発協定を締結した。大学・研究機関の研究者向けに2027年の試験提供を予定する。",
+    "category": "ai",
+    "source": "国立情報学研究所（NII）",
+    "source_url": "https://www.nii.ac.jp/news/release/2026/1225-1.html",
+    "why_it_matters": "国産オープンLLMを実際の研究業務へつなぐ取り組みとなる。機密データの管理と、複数モデルを使う際の品質・費用を両立できるかが社会実装の判断材料になる。",
+    "core_facts": [
+      "連携技術の研究開発、タスク分析とモデル改良、安全なシステムの設計・評価を協定に盛り込んだ。",
+      "LLM-jpが担うタスクの出力をFuguが検証・統合し、性能と信頼性を保ちながら費用を抑えることを目指す。",
+      "今回の発表は開発協定であり、新システムの一般提供開始ではない。"
+    ],
+    "tags": [
+      "国産LLM",
+      "Sakana AI",
+      "共同研究",
+      "AI for Science"
+    ],
+    "published_at": "2026-12-25T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 2,
+    "region": "japan",
+    "edition_date": "2026-12-25",
+    "collected_at": "2026-12-25T16:58:39+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "nii-20261225-llm-jp-live-release",
+    "title": "NII、日本語の同時双方向音声対話モデル「LLM-jp-Live」を公開",
+    "summary": "NIIは12月25日、日本語LLMを基盤とする「LLM-jp-Live」の一般公開を発表した。相手の声を聞きながら応答し、相づちや割り込みを含むリアルタイム対話に対応する。",
+    "category": "development",
+    "source": "国立情報学研究所（NII）",
+    "source_url": "https://www.nii.ac.jp/news/release/2026/1225-2.html",
+    "why_it_matters": "国内の開発者が日本語音声対話を検証するための選択肢が増える。窓口案内や学習支援への応用では、実際の利用環境で応答の正確さや会話の間合いを確かめる必要がある。",
+    "core_facts": [
+      "基盤は「LLM-jp-4 8B Instruct」。商用利用可能なApache 2.0ライセンスで公開した。",
+      "実対話データや約5万時間の合成音声対話データなどを使い、段階的な学習と発話タイミングの改善を行った。",
+      "NIIは人による主観評価で既存の複数モデルより好まれる傾向を報告。評価結果は同研究所による比較に基づく。"
+    ],
+    "tags": [
+      "音声対話AI",
+      "日本語LLM",
+      "オープンモデル",
+      "LLM-jp"
+    ],
+    "published_at": "2026-12-25T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 2,
+    "region": "japan",
+    "edition_date": "2026-12-25",
+    "collected_at": "2026-12-25T16:58:39+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "fujitsu-20261225-pqc-migration-roadmap",
+    "title": "富士通、PQC移行の工程表を公表　通信・保管データ・証明書を段階対応",
+    "summary": "富士通は12月25日、主要製品・サービスと社内システムの耐量子計算機暗号（PQC）対応ロードマップを策定したと発表した。通信、保管データ、電子証明書の順に段階的な移行を進める。",
+    "category": "security",
+    "source": "富士通株式会社",
+    "source_url": "https://global.fujitsu/ja-JP/pr/news/2026/12/25-01",
+    "why_it_matters": "長期間利用する国内の基幹システムでは、製品更新や相互接続を含む移行計画が必要になる。調達側がベンダーの対応時期を踏まえ、資産の把握と更新準備を進める材料となる。",
+    "core_facts": [
+      "通信では2027年度にPQC対応の鍵交換を導入し、機密性の高い保管データは2028年度までに段階的に対応する方針。",
+      "主要製品・サービスの電子証明書は2029年末までの対応を掲げる。",
+      "社内では2027年に暗号方式を柔軟に切り替える基盤を整備する計画。各期限は今後の対応目標となる。"
+    ],
+    "tags": [
+      "PQC移行",
+      "情報資産管理",
+      "セキュリティ",
+      "富士通"
+    ],
+    "published_at": "2026-12-25T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 2,
+    "region": "japan",
+    "edition_date": "2026-12-25",
+    "collected_at": "2026-12-25T16:58:39+09:00",
+    "is_sample": false
+  },
+  {
     "id": "aplix-robutler-20261224-ai-joint-venture-mou",
     "title": "アプリックスと米Robutler、日本企業のAI導入支援へ合弁設立の基本合意",
     "summary": "アプリックスは12月24日、米Robutlerと、日本企業向けAIエージェントの導入・運用を支援する合弁会社の設立に向けた基本合意書を締結したと公表した。2027年第1四半期の設立を目指すが、最終契約などが前提となる。",
