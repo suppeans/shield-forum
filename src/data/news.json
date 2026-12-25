@@ -1,5 +1,92 @@
 [
   {
+    "id": "digitalagency-20261225-mynaportal-application-data-incident",
+    "title": "マイナポータルの電子申請関連で不正アクセス、約30万人分の情報漏えいの可能性",
+    "summary": "デジタル庁は12月25日、電子申請システムと法人設立等ワンストップサービスへの不正アクセスを公表した。約30万人分の申請関連情報が漏えいした可能性があり、調査と対象者への通知準備を進めている。",
+    "category": "security",
+    "source": "デジタル庁",
+    "source_url": "https://www.digital.go.jp/press/20261225_01",
+    "published_at": "2026-12-25T00:00:00+09:00",
+    "why_it_matters": "行政手続きの継続性と申請データの管理が問われる事案となる。利用者や企業は停止中の手続きを確認し、公式案内に沿って代替手段と不審な連絡への対応を判断する必要がある。",
+    "core_facts": [
+      "12月19日に異常を検知し、同日中に関連サービスを停止。申請を中断した際のデータも一部含まれる。",
+      "漏えいの可能性がある情報は氏名・住所等約30万人、マイナンバー約9,000人、申請書記載の口座番号約1万1,000人分。件数は調査で変動し得る。",
+      "12月25日時点で二次被害は未確認。調査を経て2027年1月のできるだけ早い復旧を目指す。健康保険証や医療費など自分の情報の確認は利用できる。"
+    ],
+    "tags": [
+      "マイナポータル",
+      "不正アクセス",
+      "個人情報",
+      "行政システム"
+    ],
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 1,
+    "region": "japan",
+    "edition_date": "2026-12-26",
+    "collected_at": "2026-12-26T01:03:30+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "fujitsu-google-20261224-airgapped-cloud-agreement",
+    "title": "富士通とGoogle Cloud、隔離型クラウドの国内提供体制づくりで連携",
+    "summary": "富士通は12月24日、Google Distributed Cloud エアギャップの再販契約を23日に締結したと発表した。富士通製サーバなどの適合性を評価し、2027年内のソブリンクラウド基盤の提供体制整備を目指す。",
+    "category": "cloud",
+    "source": "富士通株式会社",
+    "source_url": "https://global.fujitsu/ja-JP/pr/news/2026/12/24-01",
+    "published_at": "2026-12-24T00:00:00+09:00",
+    "why_it_matters": "機密情報を扱う国内組織が、運用主体やハードウェアを含めてクラウド基盤を選ぶ動きにつながる。実際の採用には、認定・評価の完了と提供条件の具体化を確認する必要がある。",
+    "core_facts": [
+      "インターネットから分離した環境でクラウドやAIを使う構成を対象とし、公共・防衛などを想定する。",
+      "FUJITSU-MONAKA、Fujitsu MONAKA Server、PRIMERGYの適合性評価に合意した。",
+      "評価とオペレーターパートナー認定は2027年秋を目途に完了を目指す。国内運用・保守を柱とする体制は今後整備する計画。"
+    ],
+    "tags": [
+      "ソブリンクラウド",
+      "Google Cloud",
+      "エアギャップ",
+      "国産サーバ"
+    ],
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 2,
+    "region": "japan",
+    "edition_date": "2026-12-26",
+    "collected_at": "2026-12-26T01:03:30+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "sboai-sbcands-20261224-paas-resale-mou",
+    "title": "SB OAI JapanとSB C&S、PaaSの診断メニュー再販へ基本合意",
+    "summary": "SB OAI JapanとSB C&Sは12月24日、Patching as a Serviceの3つの診断メニューを再販するための基本合意を発表した。まず「侵入可否診断」の提供・販売体制を整える。",
+    "category": "business",
+    "source": "SB C&S株式会社・SB OAI Japan合同会社",
+    "source_url": "https://cas.softbank.jp/press/261224_01/",
+    "published_at": "2026-12-24T00:00:00+09:00",
+    "why_it_matters": "国内の販売パートナーを通じ、企業がセキュリティ診断を検討する窓口が広がる可能性がある。契約や導入を判断する際は、各メニューの開始時期と提供範囲を確認する必要がある。",
+    "core_facts": [
+      "SB OAI Japanはサービス提供の準備、SB C&Sは販売パートナー経由での提供準備を担う。",
+      "ブラックボックス診断とソースコード診断は、両社の体制が整い次第展開する予定。",
+      "今回の公告は再販に向けた協業の基本合意であり、3メニューすべての再販開始を示すものではない。"
+    ],
+    "tags": [
+      "セキュリティ診断",
+      "販売提携",
+      "SB OAI Japan",
+      "SB C&S"
+    ],
+    "published_time_known": false,
+    "image_url": null,
+    "featured": false,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-26",
+    "collected_at": "2026-12-26T01:03:30+09:00",
+    "is_sample": false
+  },
+  {
     "id": "nii-sakana-20261225-fugu-llm-jp-agreement",
     "title": "NIIとSakana AI、国産LLMをFuguに組み込む共同開発へ",
     "summary": "NIIとSakana AIは12月25日、LLM-jpモデルと複数モデルを協調させる「Sakana Fugu」を連携するAIシステムの開発協定を締結した。大学・研究機関の研究者向けに2027年の試験提供を予定する。",
