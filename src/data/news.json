@@ -1,5 +1,63 @@
 [
   {
+    "id": "lifebook-20261225-valtes-group-acquisition",
+    "title": "Lifebookがバルテスグループ入り、Web開発と品質支援の連携を強化へ",
+    "summary": "Lifebookは12月25日、バルテス・ホールディングスによる全株式取得を受け、同日付でグループに加わったと発表した。企画・設計・開発からテストまでの提供体制を強化する方針。",
+    "category": "business",
+    "source": "株式会社Lifebook",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000006.000178467.html",
+    "published_at": "2026-12-25T15:30:00+09:00",
+    "why_it_matters": "国内の受託開発で、Web戦略やAI開発と品質保証をつなぐ体制づくりとなる。顧客への具体的な効果は、今後の共同案件や運用支援の内容を通じて評価する必要がある。",
+    "core_facts": [
+      "LifebookはWebサイトやサービスの企画・構築、運用保守を手がける。",
+      "同社のデジタル戦略、インターフェース設計、AI関連開発と、バルテス側のソフトウェアテスト・品質向上支援の知見を組み合わせる。",
+      "今回の公告は全株式取得によるグループ参画の発表であり、新サービスの一般提供開始ではない。"
+    ],
+    "tags": [
+      "企業買収",
+      "Web開発",
+      "品質保証",
+      "バルテス"
+    ],
+    "published_time_known": true,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-27",
+    "collected_at": "2026-12-27T08:59:02+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "grcs-20261225-scs-assessment-designation",
+    "title": "GRCS、SCS評価制度の評価機関・技術検証事業者に指定",
+    "summary": "GRCSは12月25日、IPAが運営するSCS評価制度で2区分の指定を受けたと発表した。文書確認・実地審査と技術検証を含む支援サービスを提供する。",
+    "category": "security",
+    "source": "株式会社GRCS",
+    "source_url": "https://www.grcs.co.jp/news/20261225",
+    "published_at": "2026-12-25T10:00:00+09:00",
+    "why_it_matters": "取引先を含む国内企業のセキュリティ対策を共通基準で確認するための実施体制が広がる。評価を受ける企業は、審査と改善支援それぞれの範囲や独立性を確認する必要がある。",
+    "core_facts": [
+      "評価機関として★4の第三者評価を、技術検証事業者としてWebアプリや基盤などの脆弱性診断を実施する。",
+      "既存の取得支援では、基準との差分把握から規程整備、運用定着までを支援する。",
+      "同社は評価・技術検証と取得支援コンサルティングを、別組織・別体制で分離して運営するとしている。"
+    ],
+    "tags": [
+      "SCS評価制度",
+      "サプライチェーン",
+      "第三者評価",
+      "GRCS"
+    ],
+    "published_time_known": true,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-27",
+    "collected_at": "2026-12-27T08:59:02+09:00",
+    "is_sample": false
+  },
+  {
     "id": "nttdata-20261224-opencanvas-oracle-west",
     "title": "NTTデータ、Oracle Alloyのソブリンクラウドを西日本へ拡大",
     "summary": "NTTデータは12月24日、「OpenCanvas Type-Oracle Alloy」を12月から西日本リージョンでも提供すると発表した。既存の東日本と合わせ、国内でデータを保持しながら災害復旧に備える構成を支援する。",
