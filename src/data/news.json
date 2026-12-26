@@ -1,5 +1,63 @@
 [
   {
+    "id": "fujisoft-alphaus-20261225-smart-reservation-service",
+    "title": "富士ソフト、AWSの長期契約に伴う未使用リスクを抑えるサービスを提供",
+    "summary": "富士ソフトは12月25日、アルファスの「スマート予約割引サービス」の提供開始を発表した。AWSの長期契約による割引を活用しながら、未使用分を所定の条件で返金する仕組みを取り扱う。",
+    "category": "cloud",
+    "source": "富士ソフト株式会社",
+    "source_url": "https://www.fsi.co.jp/company/news/20261225.html",
+    "why_it_matters": "国内企業がクラウド費用の削減と需要変動への対応を両立するための選択肢となる。導入判断では割引率だけでなく、返金条件や成果報酬を含む総費用を確認する必要がある。",
+    "core_facts": [
+      "販売代理店契約は11月25日に締結。10月のローンチパートナー参画を経て提供体制を整えた。",
+      "AWSのリザーブドインスタンスやSavings Plansを活用する、アルファスの国内サービスを提供する。",
+      "既存クラウド環境を変更せず導入可能とし、初期費用不要の成果報酬型。未使用分の返金には所定の条件がある。"
+    ],
+    "tags": [
+      "AWS",
+      "クラウド費用",
+      "FinOps",
+      "富士ソフト"
+    ],
+    "published_at": "2026-12-25T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-26",
+    "collected_at": "2026-12-26T16:59:48+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "future-20261225-aihub-daishi-toho",
+    "title": "第四北越銀行と東邦銀行、融資業務向けAI基盤の構築を開始",
+    "summary": "フューチャーアーキテクトは12月25日、両行に「FutureBANK AI HUB」を導入し、10月から構築を始めたと発表した。既存の融資関連システムと連携し、行内情報の活用や決算書分析などを支援する。",
+    "category": "dx",
+    "source": "フューチャーアーキテクト株式会社",
+    "source_url": "https://www.future.co.jp/press_room/PDF/PressRelease_FutureBANK_AI_HUB_20261225.pdf",
+    "why_it_matters": "地域金融機関で、既存の業務データと生成AIを結び付ける取り組みが広がる。品質の安定化や知識継承への効果は、運用開始後の検証と行員の確認体制を含めて評価する必要がある。",
+    "core_facts": [
+      "行内マニュアルと審査データをRAGで活用し、融資業務を横断して支援する計画。",
+      "決算書の科目明細を生成AIで読み取ってデータ化する機能も提供予定としている。",
+      "第四北越銀行では比較帳票の自動作成、東邦銀行では事業性評価の情報入力やヒアリング整理を支援する。今回の発表は構築プロジェクトに関するもの。"
+    ],
+    "tags": [
+      "地域金融機関",
+      "融資業務",
+      "AIエージェント",
+      "RAG"
+    ],
+    "published_at": "2026-12-25T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-26",
+    "collected_at": "2026-12-26T16:59:48+09:00",
+    "is_sample": false
+  },
+  {
     "id": "hitachi-20261225-supply-chain-hybrid-agents",
     "title": "日立、在庫・生産・調達を横断して判断を支援するAI技術を開発",
     "summary": "日立は12月25日、サプライチェーンの問題分析から対策案、実行計画づくりまでを支援するAIエージェント技術を発表した。探索的な分析と専門家の手順に従う定型処理を、役割の異なるエージェントで分担する。",
