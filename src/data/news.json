@@ -1,5 +1,63 @@
 [
   {
+    "id": "nttdata-20261224-opencanvas-oracle-west",
+    "title": "NTTデータ、Oracle Alloyのソブリンクラウドを西日本へ拡大",
+    "summary": "NTTデータは12月24日、「OpenCanvas Type-Oracle Alloy」を12月から西日本リージョンでも提供すると発表した。既存の東日本と合わせ、国内でデータを保持しながら災害復旧に備える構成を支援する。",
+    "category": "cloud",
+    "source": "株式会社NTTデータ",
+    "source_url": "https://www.nttdata.com/global/ja/news/topics/2026/122400/",
+    "why_it_matters": "国内の金融・公共分野で、データの所在と事業継続を両立するクラウド構成の選択肢が増える。導入時には復旧要件やデータ複製、運用責任を具体的に確認する必要がある。",
+    "core_facts": [
+      "NTTデータの運用管理で、200以上のOCIのクラウド・AIサービスを提供する。東日本は2025年12月に提供を開始した。",
+      "国内2リージョンを使い、一方の障害時に他方で復旧する構成を可能にする。",
+      "IOWN APNによる接続環境の整備と連携の高度化は今後の計画としている。"
+    ],
+    "tags": [
+      "NTTデータ",
+      "ソブリンクラウド",
+      "Oracle Alloy",
+      "災害復旧"
+    ],
+    "published_at": "2026-12-24T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-27",
+    "collected_at": "2026-12-27T01:01:47+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "ipa-20261224-cbt-new-application-site",
+    "title": "IPA、ITパスポートなど3試験の申込サイトを1月7日に新設予定",
+    "summary": "IPAは12月24日、ITパスポート、情報セキュリティマネジメント、基本情報技術者試験の新しい申込受付サイトを2027年1月7日に開設する予定と発表した。アカウントの引き継ぎ条件は試験ごとに異なる。",
+    "category": "careers",
+    "source": "情報処理推進機構（IPA）",
+    "source_url": "https://www.ipa.go.jp/news/2026/shiken_20261224-2.html",
+    "why_it_matters": "国内でIT資格の取得を目指す学生や技術者は、試験の休止期間とアカウント移行を踏まえて準備する必要がある。予定日の変更も含め、申込前にIPAの最新案内を確認したい。",
+    "core_facts": [
+      "情報セキュリティマネジメントと基本情報技術者の既存マイページアカウントは継続利用できる。",
+      "ITパスポート専用サイトの利用者IDは継続利用できず、新サイトでアカウント作成が必要。旧専用サイトは1月28日19時終了予定。",
+      "3試験は12月27日で一時休止する。既存マイページは12月28日12時から1月12日10時まで保守で閲覧できない予定。"
+    ],
+    "tags": [
+      "IPA",
+      "情報処理技術者試験",
+      "IT資格",
+      "申込サイト"
+    ],
+    "published_at": "2026-12-24T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-27",
+    "collected_at": "2026-12-27T01:01:47+09:00",
+    "is_sample": false
+  },
+  {
     "id": "fujisoft-alphaus-20261225-smart-reservation-service",
     "title": "富士ソフト、AWSの長期契約に伴う未使用リスクを抑えるサービスを提供",
     "summary": "富士ソフトは12月25日、アルファスの「スマート予約割引サービス」の提供開始を発表した。AWSの長期契約による割引を活用しながら、未使用分を所定の条件で返金する仕組みを取り扱う。",
