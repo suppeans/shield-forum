@@ -1,5 +1,35 @@
 [
   {
+    "id": "viewsend-20261227-ai-radiology-report-pilot",
+    "title": "ViewSend ICT、生成AIによる画像診断報告書の作成支援を実証",
+    "summary": "ViewSend ICTは12月27日、牛久愛和総合病院で生成AIによる読影報告書の作成支援ツールの実証を12月に始めたと発表した。現在は実患者データを使わない初期検証で、2027年1月から患者データを用いた検証を予定する。",
+    "category": "dx",
+    "source": "ViewSend ICT株式会社",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000022.000126973.html",
+    "published_at": "2026-12-27T07:00:00+09:00",
+    "published_time_known": true,
+    "image_url": null,
+    "why_it_matters": "国内の医療DXで、専門医の判断を維持しながら文書作成を支援する取り組みとなる。作成時間や文案の適切さへの効果は、今後の実証結果を確認する必要がある。",
+    "core_facts": [
+      "医師が入力した要点からAIが所見の文案を作り、専門医が確認・修正して診断と報告書を確定する。",
+      "誤字や医学用語、左右・数値の不一致を確認し、修正候補を示す機能も備える。",
+      "実証では作成時間、対応件数、操作性と文案の適切さを検証する予定。",
+      "実証結果を踏まえ、2027年4月を目標にViewSend利用医療機関への正式提供を目指す。"
+    ],
+    "tags": [
+      "生成AI",
+      "医療DX",
+      "画像診断",
+      "実証実験"
+    ],
+    "featured": true,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-28",
+    "collected_at": "2026-12-28T00:58:23+09:00",
+    "is_sample": false
+  },
+  {
     "id": "mjs-20261225-generative-ai-consulting",
     "title": "MJS、中小企業と会計事務所向けに生成AIの業務定着を支援",
     "summary": "ミロク情報サービスは12月25日、生成AI活用の伴走支援を12月から提供すると発表した。業務の棚卸しや導入候補の優先順位付け、試用・評価を通じ、組織で使い続けられる体制づくりを支援する。",
