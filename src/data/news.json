@@ -1,5 +1,35 @@
 [
   {
+    "id": "skhynix-20261227-hbm4e-mass-production",
+    "title": "SK hynix、8層32GBのHBM4E量産を開始",
+    "summary": "SK hynixは12月27日、AI向けメモリー「HBM4E」の開発完了と量産開始を発表した。今回は8層32GB品が対象で、顧客の認証・システム最適化向けに量産仕様品を供給し、需要に合わせて生産規模を拡大する方針。",
+    "category": "semiconductors",
+    "source": "SK hynix",
+    "source_url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+    "published_at": "2026-12-27T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "日本のクラウド事業者やAI基盤の調達担当者にとって、次世代アクセラレーターのメモリー性能と供給計画を見極める材料となる。国内での導入時期や調達条件は今回の発表では示されていない。",
+    "core_facts": [
+      "32GbのDRAMを8枚積層した32GB品を、当初計画より前倒しで量産する。",
+      "同社によると、ピン当たりの転送速度は16Gbps超で、前世代HBM4比の電力効率は20％超向上する。",
+      "1c世代のDRAM、12nmのベースダイ、Advanced MR-MUF実装技術を組み合わせる。",
+      "顧客の製品投入計画に合わせた供給拡大を目指し、量産仕様品による認証とシステム最適化を進める。"
+    ],
+    "tags": [
+      "HBM4E",
+      "AI半導体",
+      "メモリー",
+      "データセンター"
+    ],
+    "featured": true,
+    "priority": 2,
+    "region": "global",
+    "edition_date": "2026-12-28",
+    "collected_at": "2026-12-28T08:57:51+09:00",
+    "is_sample": false
+  },
+  {
     "id": "viewsend-20261227-ai-radiology-report-pilot",
     "title": "ViewSend ICT、生成AIによる画像診断報告書の作成支援を実証",
     "summary": "ViewSend ICTは12月27日、牛久愛和総合病院で生成AIによる読影報告書の作成支援ツールの実証を12月に始めたと発表した。現在は実患者データを使わない初期検証で、2027年1月から患者データを用いた検証を予定する。",
