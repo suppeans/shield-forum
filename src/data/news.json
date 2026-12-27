@@ -1,5 +1,63 @@
 [
   {
+    "id": "mjs-20261225-generative-ai-consulting",
+    "title": "MJS、中小企業と会計事務所向けに生成AIの業務定着を支援",
+    "summary": "ミロク情報サービスは12月25日、生成AI活用の伴走支援を12月から提供すると発表した。業務の棚卸しや導入候補の優先順位付け、試用・評価を通じ、組織で使い続けられる体制づくりを支援する。",
+    "category": "dx",
+    "source": "株式会社ミロク情報サービス",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000570.000018493.html",
+    "published_at": "2026-12-25T11:00:00+09:00",
+    "why_it_matters": "専門人材が限られる中小企業にとって、AIの試用を日常業務へつなげる選択肢になる。効果の評価では、対象業務の時間や品質を導入前後で比較することが求められる。",
+    "core_facts": [
+      "「MJS DXコンサルティング」の一環として、中小企業と会計事務所を対象に提供する。",
+      "業務整理から試用・評価までを支援し、希望に応じて導入実行や定着化、定期的な効果測定にも対応する。",
+      "ITコーディネータ資格の合格者・保有者140人を中心とする全国33拠点の人材が支援する。"
+    ],
+    "tags": [
+      "生成AI",
+      "中小企業",
+      "会計事務所",
+      "業務改善"
+    ],
+    "published_time_known": true,
+    "image_url": null,
+    "featured": false,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-27",
+    "collected_at": "2026-12-27T16:58:57+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "supernova-20261225-stella-meeting-update",
+    "title": "Stella AI for Biz、議事録の回数制限を撤廃し1回2時間に拡大",
+    "summary": "SUPERNOVAは12月25日、法人向け「Stella AI for Biz」の議事録機能を更新した。1日5回の制限をなくし、ブラウザとデスクトップアプリでは1回の上限を90分から2時間に延ばす。料金は据え置く。",
+    "category": "ai",
+    "source": "株式会社SUPERNOVA",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000113.000138218.html",
+    "published_at": "2026-12-25T09:54:00+09:00",
+    "why_it_matters": "会議の多い国内企業で、利用回数を気にせず記録を作成しやすくなる。長時間会議への対応状況は利用端末によって異なるため、導入時の確認が必要となる。",
+    "core_facts": [
+      "12月25日から議事録の利用回数を無制限に変更する。",
+      "2時間への拡大はWebブラウザとデスクトップアプリが対象。モバイルアプリは後日対応し、それまでは90分が上限となる。",
+      "月額換算2,000円（税抜）は、1人あたり年額24,000円（税抜）の年額プランに基づく。"
+    ],
+    "tags": [
+      "生成AI",
+      "議事録",
+      "法人向けサービス",
+      "業務効率化"
+    ],
+    "published_time_known": true,
+    "image_url": null,
+    "featured": false,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-27",
+    "collected_at": "2026-12-27T16:58:57+09:00",
+    "is_sample": false
+  },
+  {
     "id": "lifebook-20261225-valtes-group-acquisition",
     "title": "Lifebookがバルテスグループ入り、Web開発と品質支援の連携を強化へ",
     "summary": "Lifebookは12月25日、バルテス・ホールディングスによる全株式取得を受け、同日付でグループに加わったと発表した。企画・設計・開発からテストまでの提供体制を強化する方針。",
