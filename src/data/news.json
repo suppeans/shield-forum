@@ -1,5 +1,64 @@
 [
   {
+    "id": "digitalagency-20261228-gennai-model-usage-call",
+    "title": "デジタル庁、「源内」の2027年度基盤モデル使用権を公募",
+    "summary": "デジタル庁は12月28日、ガバメントAI「源内」で2027年度に利用する基盤モデルの使用権購入に向け、公募を開始した。受付は2027年1月27日17時まで。5月の予告から件名と応募要件の一部が変更されている。",
+    "category": "policy",
+    "source": "デジタル庁",
+    "source_url": "https://www.digital.go.jp/policies/genai/cf9e35b6-77e5-4379-ba20-adcdba5bbb5b",
+    "published_at": "2026-12-28T00:00:00+09:00",
+    "why_it_matters": "政府のAI利用基盤に関わる調達が具体化し、国内のモデル開発事業者にとって応募条件を検討する機会となる。予告時の条件を前提にせず、最新の公募資料を確認する必要がある。",
+    "core_facts": [
+      "対象は、AIソブリンティ確保に向けた「源内」の基盤モデル使用権の購入。",
+      "公募期間は2026年12月28日から2027年1月27日17時まで。",
+      "評価テスト方法などは5月29日に予告されていたが、公募件名と応募要件は一部変更された。"
+    ],
+    "tags": [
+      "ガバメントAI",
+      "源内",
+      "基盤モデル",
+      "政府調達"
+    ],
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 2,
+    "region": "japan",
+    "edition_date": "2026-12-28",
+    "collected_at": "2026-12-28T17:03:04+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "jvn-20261228-growi-authorization-fix",
+    "title": "GROWIの権限制限を解除できる脆弱性、v8.0.12で修正",
+    "summary": "JVNは12月28日、GROWIの権限チェック不備を公表した。有効なログインセッションを持つユーザーが自身への制限を解除し、制限対象のページを閲覧・編集できる可能性がある。v8.0.12で修正されている。",
+    "category": "security",
+    "source": "JVN（JPCERT/CC・IPA）",
+    "source_url": "https://jvn.jp/vu/JVNVU91629745/",
+    "published_at": "2026-12-28T00:00:00+09:00",
+    "why_it_matters": "社内Wikiで権限を分けて情報を管理する国内企業は、更新とアカウント設定の点検を優先する必要がある。修正を適用しても、既に変更された設定は自動で元に戻らない点に注意したい。",
+    "core_facts": [
+      "対象はGROWI v1.0.0からv8.0.11。CVE番号はCVE-2026-158844。",
+      "開発者は悪用を確認していない一方、悪用が疑われる事象が報告されているとしている。",
+      "最新版への更新が推奨され、更新できない場合は該当APIへのアクセス遮断が回避策となる。",
+      "対策後も意図しないアカウント設定がないか確認するよう案内している。"
+    ],
+    "tags": [
+      "GROWI",
+      "脆弱性",
+      "アクセス制御",
+      "更新情報"
+    ],
+    "published_time_known": false,
+    "image_url": null,
+    "featured": true,
+    "priority": 2,
+    "region": "japan",
+    "edition_date": "2026-12-28",
+    "collected_at": "2026-12-28T17:03:04+09:00",
+    "is_sample": false
+  },
+  {
     "id": "skhynix-20261227-hbm4e-mass-production",
     "title": "SK hynix、8層32GBのHBM4E量産を開始",
     "summary": "SK hynixは12月27日、AI向けメモリー「HBM4E」の開発完了と量産開始を発表した。今回は8層32GB品が対象で、顧客の認証・システム最適化向けに量産仕様品を供給し、需要に合わせて生産規模を拡大する方針。",
