@@ -1,5 +1,35 @@
 [
   {
+    "id": "alliedtelesis-20261228-x230-v2-six-models",
+    "title": "アライドテレシス、クラウド管理対応スイッチ6機種を追加",
+    "summary": "アライドテレシスは12月28日、「CentreCOM x230 V2」に10・18・28ポート構成の計6製品を追加し、受注を開始した。各構成でPoE給電の有無を選べる。出荷開始は2027年1月4日を予定する。",
+    "category": "business",
+    "source": "アライドテレシス株式会社",
+    "source_url": "https://www.allied-telesis.co.jp/news/nr261228/",
+    "published_at": "2026-12-28T00:00:00+09:00",
+    "published_time_known": false,
+    "image_url": null,
+    "why_it_matters": "国内企業や教育・医療施設で、接続機器の台数と給電要件に合わせたネットワーク更新の選択肢が増える。遠隔管理の導入費用には、機器本体に加えて必要なライセンスや対応条件も織り込む必要がある。",
+    "core_facts": [
+      "10・18・28ポートの各構成にPoEモデルと非PoEモデルを用意する。",
+      "PoEモデルは1ポート最大30Wに対応し、装置全体の給電上限はモデルごとに異なる。",
+      "Allied OneConnectによる接続状況の可視化や設定・ファームウェア配信に対応する。",
+      "Allied OneConnectは別売ライセンスと対応ハードウェア・ファームウェアが必要で、AMF PLUSとの併用はできない。"
+    ],
+    "tags": [
+      "ネットワーク",
+      "スイッチ",
+      "PoE",
+      "クラウド管理"
+    ],
+    "featured": false,
+    "priority": 3,
+    "region": "japan",
+    "edition_date": "2026-12-29",
+    "collected_at": "2026-12-29T09:02:00+09:00",
+    "is_sample": false
+  },
+  {
     "id": "digitalagency-20261228-gss-personal-data-followup",
     "title": "GSSファイル共有の漏えい可能性、個人情報約6.1万件と公表",
     "summary": "デジタル庁は12月28日、GSSのファイル共有サービスに関する続報を公表した。漏えいした可能性がある個人情報は約6.1万件で、政府機関の職員や業務に関わった事業者・個人などが対象。現時点で二次被害は確認されていない。",
