@@ -1,5 +1,122 @@
 [
   {
+    "id": "shogakukan-20261229-id-unauthorized-access",
+    "title": "小学館IDなどに不正アクセス、約228万人に情報漏えいのおそれ",
+    "summary": "小学館は12月29日、小学館IDと関連サービスへの不正アクセスを公表した。影響を受けた可能性がある利用者は約228万人と推計するが、実際の漏えい人数を示すものではなく、外部流出の有無や範囲は調査中。",
+    "category": "security",
+    "source": "株式会社小学館",
+    "source_url": "https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf",
+    "published_at": "2026-12-29T00:00:00+09:00",
+    "published_time_known": false,
+    "why_it_matters": "国内の会員認証基盤への侵入が複数サービスに及ぶ事例。出版社やEC事業者には管理者認証の保護が、利用者には企業を装う連絡への注意が求められる。",
+    "core_facts": [
+      "12月25日に不審なアクセスを確認。管理者の認証情報を悪用した侵入が判明した。",
+      "氏名、メールアドレス、一部の購入・配送情報が対象となる可能性がある。クレジットカード情報の漏えいはないとする。",
+      "小学館IDは安全対策と検証後に再開。現時点で具体的な二次被害は確認されていない。"
+    ],
+    "tags": [
+      "小学館ID",
+      "不正アクセス",
+      "個人情報",
+      "認証管理"
+    ],
+    "featured": true,
+    "priority": 1,
+    "image_url": null,
+    "region": "japan",
+    "edition_date": "2026-12-30",
+    "collected_at": "2026-12-30T16:59:11+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "sofmap-20261229-pksha-faq-data-leak",
+    "title": "ソフマップ、問い合わせシステム経由で顧客情報110,798件が漏えい",
+    "summary": "ソフマップは12月29日、問い合わせ対応に使う「PKSHA FAQ」への不正アクセスで、顧客情報110,798件が漏えいしたと公表した。氏名やメールアドレスなどが含まれ、対象者へ順次連絡する。",
+    "category": "security",
+    "source": "株式会社ソフマップ",
+    "source_url": "https://www.sofmap.co.jp/media/2744",
+    "published_at": "2026-12-29T00:00:00+09:00",
+    "published_time_known": false,
+    "why_it_matters": "国内小売業の委託先システムに保存した問い合わせ情報も侵入時の被害対象になる。入力欄への想定外の情報記入を抑える設計と、委託先の認証・アクセス管理の点検が重要となる。",
+    "core_facts": [
+      "11月6～7日に管理画面への不正ログインを確認。12月3日と9日にはフォーム機能を悪用した別のアクセスも発生した。",
+      "ポイントカード番号の登録欄には、クレジットカード番号とみられる情報が14件含まれていた。",
+      "電話番号、住所、セキュリティコード、通販サイトのログインパスワードは同システムが保有せず、漏えい対象に含まれない。",
+      "不正利用されたアカウントの無効化、アクセス制限、アプリケーション改修を実施した。"
+    ],
+    "tags": [
+      "ソフマップ",
+      "PKSHA FAQ",
+      "情報漏えい",
+      "委託先管理"
+    ],
+    "featured": true,
+    "priority": 2,
+    "image_url": null,
+    "region": "japan",
+    "edition_date": "2026-12-30",
+    "collected_at": "2026-12-30T16:59:11+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "alab-20261229-jclaw-agent-operations",
+    "title": "A Lab、AIの実行権限と承認を管理する「J Claw」を提供開始",
+    "summary": "合同会社ASSETのA Labは12月29日、AIエージェントの実行を統制する「J Claw」と業務運営基盤「J Claw Studio」を提供開始した。業務知識を組み込んだPackを選び、承認・権限・予算管理のもとで利用する。",
+    "category": "ai",
+    "source": "合同会社ASSET（A Lab）",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000002.000197160.html",
+    "published_at": "2026-12-29T21:00:00+09:00",
+    "published_time_known": true,
+    "why_it_matters": "日本の中小企業がAIに送信やデータ更新を任せる際、実行権限と人の承認を管理する選択肢が増える。実際の導入では、自社の承認規程や既存システムとの適合を確かめたい。",
+    "core_facts": [
+      "承認が必要と設定した操作は、人が承認するまで実行しない。実行ごとの権限確認と監査記録に対応する。",
+      "Pack Libraryには準備中を含む31の業務用Packを掲載する。",
+      "オンプレミス向け「J Claw Local」は2027年2月初旬の提供予定。"
+    ],
+    "tags": [
+      "AIエージェント",
+      "承認管理",
+      "中小企業",
+      "オンプレミス"
+    ],
+    "featured": false,
+    "priority": 3,
+    "image_url": null,
+    "region": "japan",
+    "edition_date": "2026-12-30",
+    "collected_at": "2026-12-30T16:59:11+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "papageno-20261229-narrative-ai-announcement",
+    "title": "「AI支援さん」、支援記録を横断検索する機能を1月提供へ",
+    "summary": "パパゲーノは12月29日、障害福祉向け「AI支援さん」に、利用者情報と過去の支援記録を検索して答える機能を追加すると発表した。提供開始は2027年1月を予定する。",
+    "category": "dx",
+    "source": "株式会社パパゲーノ",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000053.000098762.html",
+    "published_at": "2026-12-29T22:00:00+09:00",
+    "published_time_known": true,
+    "why_it_matters": "国内の福祉事業所で、担当者に集中しがちな記録の確認や引き継ぎを支援する取り組み。要配慮情報を扱うため、利用範囲と送信先の管理、原記録に基づく職員の確認が重要になる。",
+    "core_facts": [
+      "RAGを使って過去の記録を検索し、記録日や出典、引用文を示して回答する設計。",
+      "外部AIへの送信前に、利用者名・職員名などの氏名を仮名加工すると説明する。",
+      "事業所が設定を有効にした場合のみ利用できるオプトイン方式を採用する。"
+    ],
+    "tags": [
+      "福祉DX",
+      "RAG",
+      "支援記録",
+      "個人情報保護"
+    ],
+    "featured": false,
+    "priority": 3,
+    "image_url": null,
+    "region": "japan",
+    "edition_date": "2026-12-30",
+    "collected_at": "2026-12-30T16:59:11+09:00",
+    "is_sample": false
+  },
+  {
     "id": "writeup-20261228-ai-avatar-holiday-trial",
     "title": "ライトアップ、年末年始の問い合わせと応募前面談をAIアバターで試行",
     "summary": "ライトアップは12月28日、12月29日から1月3日までAIアバター10体で24時間の案内対応を行うと発表した。サービス説明や相談受付、応募前の面談を担い、自社での検証を経て1月4日から中小企業への案内を始める。",
