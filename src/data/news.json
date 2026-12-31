@@ -1,5 +1,64 @@
 [
   {
+    "id": "tokium-20261230-upload-site-data-leak",
+    "title": "TOKIUM、請求書送付企業の一覧情報が約47万件流出と推計",
+    "summary": "TOKIUMは12月30日、請求書アップロードサイトへの不正アクセスを公表した。9月16日に取得された送付企業の登録情報を約47万件と推計し、12月20日にも19,930件の取得を確認した。件数には重複があり、単純な企業数ではない。",
+    "category": "security",
+    "source": "株式会社TOKIUM",
+    "source_url": "https://corp.tokium.jp/news/91-ei6pzav/",
+    "published_at": "2026-12-30T00:00:00+09:00",
+    "published_time_known": false,
+    "why_it_matters": "国内の経理クラウドでは、契約企業以外の取引先情報も保管される。利用企業と送付側の双方で情報の範囲を確認し、権限外の一覧取得を防ぐアクセス制御を点検する必要がある。",
+    "core_facts": [
+      "原因は一覧情報へのアクセス制御の不備。12月20日に修正し、安全確認後に同日中にサービスを再開した。",
+      "9月の約47万件のうち約31万件は送付企業名を含まない。その他も同一企業・個人が複数行に含まれる場合がある。",
+      "取得された一覧に、請求書ファイル、送付企業自身のメール・電話・住所、ログイン情報は含まれない。",
+      "現時点で二次被害は確認されていない。"
+    ],
+    "tags": [
+      "TOKIUM",
+      "経理クラウド",
+      "情報漏えい",
+      "アクセス制御"
+    ],
+    "featured": true,
+    "priority": 2,
+    "image_url": null,
+    "region": "japan",
+    "edition_date": "2026-12-31",
+    "collected_at": "2026-12-31T17:02:29+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "lunatech-20261230-luna-aio-announcement",
+    "title": "Luna Tech、AI回答での自社掲載を毎週測る「Luna AIO」を1月提供へ",
+    "summary": "Luna Techは12月30日、ChatGPT、Gemini、GoogleのAI Overviewで自社や競合がどう紹介されるかを計測する「Luna AIO」を発表した。2027年1月5日から提供する予定。",
+    "category": "ai",
+    "source": "株式会社Luna Tech",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000004.000191364.html",
+    "published_at": "2026-12-30T20:50:00+09:00",
+    "published_time_known": true,
+    "why_it_matters": "国内企業の情報発信で、検索順位に加えてAI回答の引用元や紹介内容を把握する選択肢が増える。測定結果は質問設計と実施条件に左右されるため、掲載率だけで効果を判断しない運用が求められる。",
+    "core_facts": [
+      "同じ質問を毎週計測し、掲載率、競合との比較、回答の出典を確認できる。",
+      "ツール利用は月額3万円（税別）、契約期間6か月。AIごとに質問を30問まで登録する。",
+      "記事制作やサイト改善を含む支援プランは月額10万円（税別）から。"
+    ],
+    "tags": [
+      "AI検索",
+      "企業広報",
+      "掲載率",
+      "提供予定"
+    ],
+    "featured": false,
+    "priority": 3,
+    "image_url": null,
+    "region": "japan",
+    "edition_date": "2026-12-31",
+    "collected_at": "2026-12-31T17:02:29+09:00",
+    "is_sample": false
+  },
+  {
     "id": "mazda-20261230-authentication-server-incident",
     "title": "マツダの認証サーバーに不正アクセス、最大10,831件の情報漏えいのおそれ",
     "summary": "マツダは12月30日、社内の認証システムへの不正アクセスを公表した。従業員や取引先などのアカウント情報が最大10,831件漏えいした可能性がある。一部業務システムを停止しており、販売会社や取引先の業務にも影響が出ている。",
