@@ -1,5 +1,92 @@
 [
   {
+    "id": "digitalagency-20270101-gbizid-target",
+    "title": "GビズIDの法人取得率80％、達成目標を2028年度へ前倒し",
+    "summary": "古川デジタル大臣は1月1日の年頭所感で、GビズIDの法人取得率80％の達成目標を2030年度から2028年度へ早めると表明した。原則すべての行政手続で採用する方向で、関係省庁と連携する。",
+    "category": "policy",
+    "source": "デジタル庁",
+    "source_url": "https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1",
+    "published_at": "2027-01-01T00:00:00+09:00",
+    "published_time_known": false,
+    "why_it_matters": "企業向け行政手続の認証基盤をそろえる方針は、申請システムを開発・運用する国内IT事業者にも関わる。利用企業にはアカウント取得だけでなく、担当者の権限管理や引き継ぎの整備が必要になる。",
+    "core_facts": [
+      "2026年11月時点の法人取得率は約36％と説明した。",
+      "80％の目標時期を2年前倒しする新方針。すべての行政手続への導入が完了したという発表ではない。",
+      "年頭所感ではAI法の見直しを含むAIガバナンス強化の具体化も掲げた。"
+    ],
+    "tags": [
+      "GビズID",
+      "行政手続",
+      "認証基盤",
+      "デジタル庁"
+    ],
+    "featured": true,
+    "priority": 2,
+    "image_url": null,
+    "edition_date": "2027-01-02",
+    "collected_at": "2027-01-02T08:56:36+09:00",
+    "is_sample": false,
+    "region": "japan"
+  },
+  {
+    "id": "genshiai-20261231-medguard-launch",
+    "title": "GENSHI AI、医療機関向けセキュリティ診断「MedGuard」を開始",
+    "summary": "GENSHI AIは12月31日、病院やクリニック、医療団体、医療システム開発会社向けの「MedGuard」を提供開始したと発表した。外部公開資産の確認から修正後の再診断までを支援する。",
+    "category": "security",
+    "source": "株式会社GENSHI AI",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000022.000184049.html",
+    "published_at": "2026-12-31T11:54:00+09:00",
+    "published_time_known": true,
+    "why_it_matters": "診療継続に関わる国内の医療システムで、運用事情を踏まえた点検の選択肢が増える。導入時は診断範囲と時間帯、医療への影響、保守会社との責任分担を事前に確認したい。",
+    "core_facts": [
+      "Web予約や電子カルテ、遠隔保守回線などを診断対象として挙げる。",
+      "AIによる探索と専門家の手動検証を組み合わせ、改修後も再診断する。",
+      "所有者等の書面承諾を得て着手し、範囲・時間帯を事前合意する。費用は個別見積もり。"
+    ],
+    "tags": [
+      "医療IT",
+      "セキュリティ診断",
+      "MedGuard",
+      "事業継続"
+    ],
+    "featured": false,
+    "priority": 3,
+    "image_url": null,
+    "edition_date": "2027-01-02",
+    "collected_at": "2027-01-02T08:56:36+09:00",
+    "is_sample": false,
+    "region": "japan"
+  },
+  {
+    "id": "intsig-20261230-docflow-validation-program",
+    "title": "INTSIG、帳票を使ったAI-OCRの法人向け無料検証枠を提供",
+    "summary": "INTSIGは12月30日、文書処理サービス「DocFlow」の導入検証プログラムを1月1日から始めると発表した。企業が実際の帳票を使い、情報抽出や書類間の照合、後続業務での利用を試せる。",
+    "category": "dx",
+    "source": "INTSIG Information Co., Ltd.",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000020.000190361.html",
+    "published_at": "2026-12-30T10:10:00+09:00",
+    "published_time_known": true,
+    "why_it_matters": "国内企業の帳票DXでは読み取り精度に加え、照合や既存業務への接続まで確かめる必要がある。実データで試す際には個人情報や機密情報の扱い、利用条件の確認も欠かせない。",
+    "core_facts": [
+      "申し込みの承認後、最大50ページ分の無料利用枠を提供する。利用期間は開始から1か月。",
+      "非定型・多言語文書や明細の抽出、業務ルールに基づく照合などを検証する。",
+      "人的作業工数70％削減は同社が掲げる目標であり、この検証プログラムで達成済みの実績ではない。"
+    ],
+    "tags": [
+      "AI-OCR",
+      "帳票DX",
+      "導入検証",
+      "DocFlow"
+    ],
+    "featured": false,
+    "priority": 3,
+    "image_url": null,
+    "edition_date": "2027-01-02",
+    "collected_at": "2027-01-02T08:56:36+09:00",
+    "is_sample": false,
+    "region": "japan"
+  },
+  {
     "id": "nssol-20261231-mytalent-crm-data-leak",
     "title": "NSSOL、採用メール登録者1,560人に情報漏えいのおそれ",
     "summary": "日鉄ソリューションズは12月31日、委託先TalentXの「MyTalent CRM」への不正アクセスで、採用情報のメール配信登録者の情報が一部漏えいしたと発表した。対象として確認された人数は1,560人で、情報項目などを調べている。",
