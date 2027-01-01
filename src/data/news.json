@@ -1,5 +1,92 @@
 [
   {
+    "id": "nssol-20261231-mytalent-crm-data-leak",
+    "title": "NSSOL、採用メール登録者1,560人に情報漏えいのおそれ",
+    "summary": "日鉄ソリューションズは12月31日、委託先TalentXの「MyTalent CRM」への不正アクセスで、採用情報のメール配信登録者の情報が一部漏えいしたと発表した。対象として確認された人数は1,560人で、情報項目などを調べている。",
+    "category": "security",
+    "source": "日鉄ソリューションズ株式会社",
+    "source_url": "https://www.nssol.nipponsteel.com/press/2026/20261231_170000.html",
+    "published_at": "2026-12-31T00:00:00+09:00",
+    "published_time_known": false,
+    "why_it_matters": "採用候補者との継続的な接点を支える外部サービスも、個人情報の管理対象となる。国内IT企業の採用部門には委託先の管理と登録者への連絡、応募者には採用担当者を装う連絡への注意が求められる。",
+    "core_facts": [
+      "12月20日に不正アクセスが確認され、24日にNSSOL関連の個人情報の漏えいが判明した。",
+      "対象項目は氏名、メール、電話番号、生年月日などで、登録状況により異なる。決済情報は含まれない。",
+      "同社採用サイトの応募フォームで提出された応募書類等は対象外。現時点で二次被害は確認されていない。"
+    ],
+    "tags": [
+      "NSSOL",
+      "MyTalent CRM",
+      "採用情報",
+      "委託先管理"
+    ],
+    "featured": true,
+    "priority": 2,
+    "image_url": null,
+    "region": "japan",
+    "edition_date": "2027-01-02",
+    "collected_at": "2027-01-02T00:57:27+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "sakura-20261231-blooming-camp-knotplace-leak",
+    "title": "Blooming Camp、外部サービスから請求情報137件と画像117件が流出",
+    "summary": "さくらインターネットは12月31日、施設「Blooming Camp」が会員管理に使うATOMicaの「knotPLACE」への不正アクセスで、会員情報の一部が取得されたと公表した。さくら自身のシステムへの侵入は確認されていない。",
+    "category": "security",
+    "source": "さくらインターネット株式会社",
+    "source_url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/",
+    "published_at": "2026-12-31T00:00:00+09:00",
+    "published_time_known": false,
+    "why_it_matters": "施設運営で外部サービスに預けた会員情報も漏えいの対象になる。サービス提供元の調査だけでなく、利用企業側で影響範囲を把握し、会員に連絡する体制が重要となる。",
+    "core_facts": [
+      "請求情報137件には氏名、メール、契約番号、請求明細などが含まれる。",
+      "プロフィール画像117件は12月17日に取得されていたと判明。住所や電話番号等の取得は現時点で確認されていない。",
+      "カード番号はknotPLACEで管理していない。施設は同サービスの利用停止を継続し、影響範囲を確認している。"
+    ],
+    "tags": [
+      "さくらインターネット",
+      "Blooming Camp",
+      "knotPLACE",
+      "情報漏えい"
+    ],
+    "featured": true,
+    "priority": 2,
+    "image_url": null,
+    "region": "japan",
+    "edition_date": "2027-01-02",
+    "collected_at": "2027-01-02T00:57:27+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "knowledgesense-20261231-codesense-folder-approval",
+    "title": "CodeSense、フォルダ別にAI操作の承認ルールを設定する機能を計画",
+    "summary": "ナレッジセンスは12月31日、AIエージェント「CodeSense」で作業フォルダごとに承認ルールを設定する機能を提供予定と発表した。共有資料の重要度や用途に応じ、AIに任せる操作を管理する。",
+    "category": "ai",
+    "source": "株式会社ナレッジセンス",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000477.000073671.html",
+    "published_at": "2026-12-31T10:00:00+09:00",
+    "published_time_known": true,
+    "why_it_matters": "国内企業が共有フォルダの調査や編集をAIに任せる際、資料ごとに人の確認が必要な範囲を決めやすくする取り組み。導入時には自社の権限規程との整合を確かめたい。",
+    "core_facts": [
+      "未同意の設定がある場合、利用者が内容を確認し同意してから依頼を送信する予定。",
+      "チャット単位でルールを指定した場合は、フォルダ設定より優先する予定。",
+      "発表は機能の提供予告であり、具体的な提供開始日は示していない。"
+    ],
+    "tags": [
+      "CodeSense",
+      "AIエージェント",
+      "承認管理",
+      "提供予定"
+    ],
+    "featured": false,
+    "priority": 3,
+    "image_url": null,
+    "region": "japan",
+    "edition_date": "2027-01-02",
+    "collected_at": "2027-01-02T00:57:27+09:00",
+    "is_sample": false
+  },
+  {
     "id": "careerbot-20270101-local-ai-counseling-pilot",
     "title": "キャリアボット、ローカルAIとスマートグラスで大学の面談支援を実証へ",
     "summary": "キャリアボットは1月1日、大学キャリアセンターで2027年に面談支援の実証実験を始めると発表した。会話を文字起こしし、要点や次の質問をスマートグラスに表示する。",
