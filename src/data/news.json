@@ -1,5 +1,63 @@
 [
   {
+    "id": "plaud-20261231-cloud-storage-incident",
+    "title": "Plaud、クラウド上の録音・文字起こし・AI要約への不正アクセスを公表",
+    "summary": "Plaudは12月31日更新の告知で、一部顧客の録音、文字起こし、AI要約が第三者にアクセスされたと説明した。12月15日にAWS上のストレージの一部で不審な活動を検知し、調査を進めていた。",
+    "category": "security",
+    "source": "Plaud",
+    "source_url": "https://security.plaud.ai/notice",
+    "published_at": "2026-12-31T00:00:00+09:00",
+    "published_time_known": false,
+    "why_it_matters": "日本でAI議事録や録音サービスを業務利用する企業にも、端末とクラウドの保護を分けて確認する必要性を示す。対象通知を受けた場合は、録音に含まれる取引先情報や社内機密を確認し、自社の対応手順に沿って扱いたい。",
+    "core_facts": [
+      "12月31日に一部ワークスペースのファイルへの影響を特定。影響内容は利用者ごとに異なり、日本の対象人数は示していない。",
+      "同社によると、不正アクセスは遮断・対処済みで、端末の安全性とサービス運営は維持されている。データ悪用の証拠は現時点でない。",
+      "対象者へのメールは段階的に送信。未着だけでは対象外と判断できず、ファイルごとの情報は準備中としている。"
+    ],
+    "tags": [
+      "Plaud",
+      "AI議事録",
+      "クラウドストレージ",
+      "情報漏えい"
+    ],
+    "featured": true,
+    "priority": 2,
+    "region": "global",
+    "image_url": null,
+    "edition_date": "2027-01-02",
+    "collected_at": "2027-01-02T16:57:50+09:00",
+    "is_sample": false
+  },
+  {
+    "id": "alleypin-20261231-iwan-google-map-reservations",
+    "title": "iWan Cloudと1.Talkが連携、動物病院のGoogleマップ予約を電子カルテへ",
+    "summary": "アリピンは12月31日、動物病院向け電子カルテ「iWan Cloud」と予約管理システム「1.Talk」の連携を公表した。Googleマップからの予約を院内の予約一覧につなぎ、電話やWebの予約と合わせて管理する。",
+    "category": "dx",
+    "source": "アリピン株式会社",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000019.000150476.html",
+    "published_at": "2026-12-31T14:02:00+09:00",
+    "published_time_known": true,
+    "why_it_matters": "国内の動物病院で、院外の検索・予約と院内の業務管理をつなぐ取り組み。受付負担を減らすには、予約情報の重複や変更時の反映、問い合わせを人へ引き継ぐ運用も確認したい。",
+    "core_facts": [
+      "Googleマップで空き状況を確認し、そのまま予約できる仕組みを提供する。",
+      "AI問い合わせ対応は病院ごとの情報を基に、診療時間や予約方法などの案内を行う。",
+      "既存のiWan Cloud利用院向けに、初期費用0円・月額1万円（1院、税別）のキャンペーンを案内。電子カルテ料金に追加するオプションで、条件は変更される場合がある。"
+    ],
+    "tags": [
+      "獣医療DX",
+      "予約管理",
+      "電子カルテ",
+      "システム連携"
+    ],
+    "featured": false,
+    "priority": 3,
+    "region": "japan",
+    "image_url": null,
+    "edition_date": "2027-01-02",
+    "collected_at": "2027-01-02T16:57:50+09:00",
+    "is_sample": false
+  },
+  {
     "id": "digitalagency-20270101-gbizid-target",
     "title": "GビズIDの法人取得率80％、達成目標を2028年度へ前倒し",
     "summary": "古川デジタル大臣は1月1日の年頭所感で、GビズIDの法人取得率80％の達成目標を2030年度から2028年度へ早めると表明した。原則すべての行政手続で採用する方向で、関係省庁と連携する。",
